@@ -1,5 +1,5 @@
 {
-  "updatedLocal": "Nov 27, 2026, 5:18 PM PT",
+  "updatedLocal": "Nov 28, 2026, 5:10 PM PT",
   "last24h": {
     "visits": 0,
     "pageViews": 0,
@@ -7,23 +7,23 @@
   },
   "last30d": {
     "visits": 100,
-    "pageViews": 160,
+    "pageViews": 150,
     "resumeOpens": {
-      "general": 50,
+      "general": 40,
       "dispatch": 10,
       "executiveAssistant": 0,
       "logistics": 0,
-      "total": 60
+      "total": 50
     },
     "pdfClicks": 10,
     "referers": {
       "None (direct)": 80,
-      "www.clarissadward.com": 60,
+      "www.clarissadward.com": 50,
       "www.google.com": 20
     },
     "topReferer": "None (direct), 80",
     "countries": {
-      "United States": 150,
+      "United States": 140,
       "Korea, South": 10
     }
   }
