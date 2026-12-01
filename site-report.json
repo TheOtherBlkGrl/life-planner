@@ -1,31 +1,21 @@
 {
-  "updatedLocal": "Nov 29, 2026, 5:16 PM PT",
+  "updatedLocal": "Nov 30, 2026, 5:04 PM PT",
   "last24h": {
-    "visits": 2,
-    "pageViews": 2,
-    "topSource": "www.google.com 1 / None (direct) 1",
-    "note": "First real 24h data since Nov 25; both views on / (US, direct+google, mobile+desktop)"
+    "visits": 4,
+    "uniqueVisitors": 4,
+    "pageViews": 4,
+    "topSource": "None (direct) 4",
+    "note": "UK visitor on the apex host, desktop Chrome 114/macOS; opened /resume-logistics.html, /resume-executive-assistant.html and /resume-dispatch.html once each plus / (first exec-assistant path hit on record)"
   },
   "last30d": {
-    "visits": 90,
-    "pageViews": 140,
+    "startDate": "Oct 18",
+    "visits": 100,
+    "pageViews": 150,
     "resumeOpens": {
-      "general": 40,
-      "dispatch": 10,
-      "executiveAssistant": 0,
-      "logistics": 0,
-      "total": 50
+      "total": 60,
+      "detail": "/Clarissa-Ward-Resume.html 40, /resume-logistics.html 10, /resume-dispatch.html 10"
     },
-    "pdfClicks": 10,
-    "referers": {
-      "None (direct)": 70,
-      "www.clarissadward.com": 50,
-      "www.google.com": 20
-    },
-    "topReferer": "None (direct), 70",
-    "countries": {
-      "United States": 130,
-      "Korea, South": 10
-    }
+    "printClicks": 10,
+    "note": "First traffic on /resume-logistics.html; United Kingdom appears in country list for the first time (US 130, Korea 10, UK 10)"
   }
 }
