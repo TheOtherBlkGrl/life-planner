@@ -5,9 +5,10 @@
     {
       "h": "Weather",
       "items": [
-        "Fri (today) sunny 55/43, light west breeze 8 mph gusts 16, 15% daytime chance, clear night",
-        "Cold start: 45-46F through the commute, warming to 55 by midday; rain is gone",
-        "Sat Dec 5 high cloud 55/41; Sun Dec 6 cloudy 51/40; Mon Dec 7 sunny 58/40; Tue Dec 8 partly sunny 58/38, new moon; Wed Dec 9 mostly sunny 55/38"
+        "Fri (today) sunny 55/43, west breeze 8 mph gusts 16, 15% daytime chance, clear night",
+        "Cold start: 45-46F through the commute, 55 by midday; rain is gone",
+        "7-day: Sat 55/41 high cloud | Sun 51/40 cloudy | Mon 58/40 sunny | Tue 58/38 partly sunny, new moon | Wed 55/38 mostly sunny",
+        "Hourly: 5-8am 45-47F light W breeze; 9am-4pm 51-55F, dryest stretch 10am-4pm; after 5pm 50F falling to 46F by 10pm, all clear"
       ]
     },
     {
@@ -47,9 +48,10 @@
       "h": "Ease into the day",
       "items": [
         "Easy win: sun's back and the commute is dry",
-        "1. Iron pill today: Fri is an iron day and the 9am reminder will fire",
+        "1. Iron pill today: Fri is an iron day, the 9am reminder fires",
         "2. Granite day five: close week one strong; your Monday LinkedIn announcement kit is ready whenever you want it",
-        "3. Tonight the 11:59pm journal review runs; the usual autopilots carry the day"
+        "3. The Sherwin resignation-acceptance form for Lou Guevara is still sitting unsigned, last chased Wednesday morning",
+        "Then on autopilot: 10am apply run, 3pm job-lead sweep, 5pm clarissadward.com site check, 6pm lead purge, 7pm apply run, 11:58pm autobiography check, 11:59pm journal review"
       ]
     },
     {
