@@ -1,21 +1,20 @@
 {
-  "updatedLocal": "Dec 1, 2026, 5:24 PM PT",
+  "updatedLocal": "Dec 3, 2026, 5:50 PM PT",
   "last24h": {
-    "visits": 1,
-    "uniqueVisitors": 1,
-    "pageViews": 1,
-    "topSource": "www.google.com 1",
-    "note": "Single US visitor on the www host, desktop Chrome 158/Windows 11, opened / only, around noon; page-load panel has no data for the window"
+    "visits": 156,
+    "uniqueVisitors": 156,
+    "pageViews": 262,
+    "note": "Window Dec 3 12pm - Dec 4 8am ET; large jump from Dec 1's single visitor; no top-source read this run"
   },
   "last30d": {
     "startDate": "Oct 18",
-    "visits": 110,
-    "pageViews": 160,
+    "visits": 2200,
+    "pageViews": 75910,
     "resumeOpens": {
       "total": 60,
       "detail": "/Clarissa-Ward-Resume.html 40, /resume-logistics.html 10, /resume-dispatch.html 10"
     },
     "printClicks": 10,
-    "note": "Visits and page views both up 10 from yesterday (110/160); sources: direct 80, self 50, google 30; countries US 140, Korea 10, UK 10"
+    "note": "Nov 4 - Dec 4 read: 2.2k visits (dashboard rounds), 75.91k requests, with big spikes around Nov 15 and Nov 29; far above Dec 1's 110/160 from the same view, so recheck the scale on the next read. Resume opens and print clicks are Dec 1's last confirmed counts; today's path filters misfired (trailing period, returned no data) so they are unverified today"
   }
 }
