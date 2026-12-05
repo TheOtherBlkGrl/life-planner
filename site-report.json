@@ -1,20 +1,21 @@
 {
-  "updatedLocal": "Dec 3, 2026, 5:50 PM PT",
+  "updatedLocal": "Dec 4, 2026, 6:45 PM PT",
   "last24h": {
-    "visits": 156,
-    "uniqueVisitors": 156,
-    "pageViews": 262,
-    "note": "Window Dec 3 12pm - Dec 4 8am ET; large jump from Dec 1's single visitor; no top-source read this run"
+    "visits": 1,
+    "uniqueVisitors": 1,
+    "pageViews": 1,
+    "note": "Window Dec 4 ~2:30pm - Dec 4 ~6:40pm PT; single visit mid-afternoon, quiet day"
   },
   "last30d": {
     "startDate": "Oct 18",
-    "visits": 2200,
-    "pageViews": 75910,
+    "visits": 140,
+    "pageViews": 410,
+    "topSource": "planner.clarissadward.com (260 page views); None (direct) 110, www.google.com 30, www.clarissadward.com 10",
     "resumeOpens": {
-      "total": 60,
-      "detail": "/Clarissa-Ward-Resume.html 40, /resume-logistics.html 10, /resume-dispatch.html 10"
+      "total": 30,
+      "detail": "/Clarissa-Ward-Resume.html 30 page views in the 30-day window (spikes ~Nov 13 and ~Nov 16); no per-variant breakdown this read"
     },
-    "printClicks": 10,
-    "note": "Nov 4 - Dec 4 read: 2.2k visits (dashboard rounds), 75.91k requests, with big spikes around Nov 15 and Nov 29; far above Dec 1's 110/160 from the same view, so recheck the scale on the next read. Resume opens and print clicks are Dec 1's last confirmed counts; today's path filters misfired (trailing period, returned no data) so they are unverified today"
+    "printClicks": 0,
+    "note": "Scale correction: Dec 3's 2,200 visits / 75,910 page views did NOT repeat; this clean Dec 4 read (path filters entered without trailing period) shows 140/410 over the last 30 days, in line with Dec 1's 110/160. Dec 3's read was a misread of the dashboard. Print clicks read 0 in the current 30-day window, which supersedes the 10 carried from Dec 1; resume opens also revised down from 60 to 30"
   }
 }
