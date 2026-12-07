@@ -1,21 +1,21 @@
 {
-  "updatedLocal": "Dec 4, 2026, 6:45 PM PT",
+  "updatedLocal": "Dec 6, 2026, 6:20 PM PT",
   "last24h": {
     "visits": 1,
     "uniqueVisitors": 1,
     "pageViews": 1,
-    "note": "Window Dec 4 ~2:30pm - Dec 4 ~6:40pm PT; single visit mid-afternoon, quiet day"
+    "note": "24h tab was not re-read on the Dec 6 audit run; these figures are the last verified read (Dec 4, 1 visit / 1 page view) and are stale until the next daily read"
   },
   "last30d": {
     "startDate": "Oct 18",
-    "visits": 140,
-    "pageViews": 410,
-    "topSource": "planner.clarissadward.com (260 page views); None (direct) 110, www.google.com 30, www.clarissadward.com 10",
+    "visits": 110,
+    "pageViews": 310,
+    "topSource": "planner.clarissadward.com (190 page views); None (direct) 80, www.google.com 30, www.clarissadward.com 10",
     "resumeOpens": {
       "total": 30,
-      "detail": "/Clarissa-Ward-Resume.html 30 page views in the 30-day window (spikes ~Nov 13 and ~Nov 16); no per-variant breakdown this read"
+      "detail": "/Clarissa-Ward-Resume.html 30 page views in the 30-day window; the filtered view's own referer breakdown reconciles to exactly 30"
     },
     "printClicks": 0,
-    "note": "Scale correction: Dec 3's 2,200 visits / 75,910 page views did NOT repeat; this clean Dec 4 read (path filters entered without trailing period) shows 140/410 over the last 30 days, in line with Dec 1's 110/160. Dec 3's read was a misread of the dashboard. Print clicks read 0 in the current 30-day window, which supersedes the 10 carried from Dec 1; resume opens also revised down from 60 to 30"
+    "note": "Dec 6 audit run: referer counts (190+80+30+10) and host counts (planner 230, www 70, bare 10) both reconcile EXACTLY to 310 page views; resume path filter read 30, print-click path returned no data. VERDICT on the scale dispute: Dec 5's 4.07K visits / 4.83K page views is NOT supported by the dashboard panels and was a misread (likely a different analytics property or range); Dec 3's 2.2K/75.91K was the same failure. Hundreds scale confirmed. Rolling-window note: 30d reads were 140/410 (Dec 4) and 110/310 (Dec 6); the Nov 4-5 days rolling out of the window carried most of the difference. The 24h tab was not re-read this run"
   }
 }
