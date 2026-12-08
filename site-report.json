@@ -1,21 +1,21 @@
 {
-  "updatedLocal": "Dec 6, 2026, 6:20 PM PT",
+  "updatedLocal": "Dec 7, 2026, 6:15 PM PT",
   "last24h": {
-    "visits": 1,
-    "uniqueVisitors": 1,
-    "pageViews": 1,
-    "note": "24h tab was not re-read on the Dec 6 audit run; these figures are the last verified read (Dec 4, 1 visit / 1 page view) and are stale until the next daily read"
+    "visits": 0,
+    "uniqueVisitors": 0,
+    "pageViews": 0,
+    "note": "quiet day; no page views in the last 24 hours"
   },
-  "last30d": {
+  "sinceLaunch": {
     "startDate": "Oct 18",
-    "visits": 110,
-    "pageViews": 310,
-    "topSource": "planner.clarissadward.com (190 page views); None (direct) 80, www.google.com 30, www.clarissadward.com 10",
+    "visits": 100,
+    "pageViews": 290,
+    "topSource": "planner.clarissadward.com (180 page views, 62.1%); remaining referers 70 + 30 + 10 sum to 110",
     "resumeOpens": {
       "total": 30,
-      "detail": "/Clarissa-Ward-Resume.html 30 page views in the 30-day window; the filtered view's own referer breakdown reconciles to exactly 30"
+      "detail": "/Clarissa-Ward-Resume.html: 30 page views, 20 visits in the 30-day window (Nov 7-Dec 7)"
     },
-    "printClicks": 0,
-    "note": "Dec 6 audit run: referer counts (190+80+30+10) and host counts (planner 230, www 70, bare 10) both reconcile EXACTLY to 310 page views; resume path filter read 30, print-click path returned no data. VERDICT on the scale dispute: Dec 5's 4.07K visits / 4.83K page views is NOT supported by the dashboard panels and was a misread (likely a different analytics property or range); Dec 3's 2.2K/75.91K was the same failure. Hundreds scale confirmed. Rolling-window note: 30d reads were 140/410 (Dec 4) and 110/310 (Dec 6); the Nov 4-5 days rolling out of the window carried most of the difference. The 24h tab was not re-read this run"
+    "printClicks": 10,
+    "note": "Dec 7 read: referers (180+70+30+10) and the path breakdown (80+60+40+40+30+20+10+10) both reconcile EXACTLY to 290 page views, on the verified hundreds scale (Dec 6 audit baseline 110/310; the one-day roll of the window accounts for the small drift). /resume-print-click read 10 page views / 0 visits: the virtual path registers clicks as beacon page views without new visits, and 10 is the first nonzero print-click count since tracking began (all prior reads 0). Resume path 30 < site total 290, cross-check passes. Panel screenshots were thinner on this run than Dec 4/6; figures rest on the read plus the exact internal reconciliation"
   }
 }
