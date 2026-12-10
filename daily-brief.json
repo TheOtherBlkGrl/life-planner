@@ -1,33 +1,33 @@
 {
-  "updatedLocal": "Wed Dec 9, 2026, 5:30 AM PT",
-  "headline": "Wednesday, Dec 9. First crescent moon after last night's new moon, another frost morning, and the best words day of the week.",
+  "updatedLocal": "Thu Dec 10, 2026, 5:30 AM PT",
+  "headline": "Thursday, Dec 10. The mildest dawn of the week, the moon moves into Capricorn, and it's a heads-down work day.",
   "sections": [
     {
       "h": "Weather",
       "items": [
-        "Wed (today) sunny 53/37, SE breeze 5 mph gusts 13, 0% rain all day",
-        "Frost watch again: 5-9am holds 36-37F, below freezing overnight chill lingers at dawn; windshield scrape round two",
-        "7-day: Thu 55/37 partly sunny, 10% rain | Fri 55/43 sunny, NW gusts 15 | Sat 55/37 sunny, NNW gusts 21 | Sun 54/37 partly sunny | Mon 57/38 partly sunny",
-        "Hourly: 5-9am 36-37F; 10am-3pm 39-52F, peaking at 3pm; after 5pm 46F falling to 40F by 10pm"
+        "Thu (today) partly sunny 49/39, SE breeze 4 mph gusts 11, 5% rain day / 10% tonight",
+        "Frost watch stands down: 5-9am holds 40-41F, the mildest dawn of the week, no windshield scrape",
+        "7-day: Fri 55/41 partly sunny, NW gusts 18 | Sat 55/38 sunny, gusts 20 | Sun 53/36 partly sunny | Mon 56/36 sunny | Tue 54/38 mostly cloudy",
+        "Hourly: 5-9am 40-41F; 12-4pm 44-51F, peak 51F at 3-4pm; evening 48F falling to 46F by 10pm"
       ]
     },
     {
       "h": "Your sky",
-      "lead": "The first sliver of new moonlight (Moon Sagittarius 22.7, waxing crescent just born): the reset you named last night gets its first light today, and Mercury trine your natal Venus (0.5) makes it the best words day of the week.",
+      "lead": "The moon moved into Capricorn overnight (Moon Capricorn 5.2, waxing crescent 2%): heads-down, get-it-done energy, the perfect sign for a list day.",
       "items": [
-        "First crescent after the Sagittarius new moon: last night's intention gets its first push today",
-        "Mercury trine natal Venus (0.5), the tightest aspect running: your words land sweet, pitch, post, thank-you all land",
-        "Saturn trine natal Sun (1.7) + Sun trine natal Mars (2.1): steady follow-through still running, keep the Granite momentum",
-        "Venus square natal Venus (1.4): the impulse-spend guard is loosening but not gone",
-        "How to use it: today is the day to actually post the LinkedIn announcement, the sky has been building to this for three days"
+        "Moon in Capricorn (2% crescent growing): work-mode moon, favors finishing over starting",
+        "Saturn trine natal Sun (1.7): the steady-building aspect of the week, patient progress wins",
+        "Sun trine natal Mars (3.1): the drive is easing but still on, keep Granite momentum",
+        "Uranus sextile natal Venus (2.9): a small pleasant surprise is possible, creative fixes pay today",
+        "How to use it: Capricorn moons love closed loops, so pick the one open item you've been circling (LinkedIn post?) and close it"
       ],
-      "body": "Details: Moon Sag 22.7, waxing crescent 0%, elong 4.8. Mercury Sag 3.3 trine natal Venus 0.5; Neptune R Aries 2.0 trine natal Venus 0.9; Venus Scorpio 4.3 square natal Venus 1.4; Saturn R Aries 10.8 trine natal Sun 1.7; Sun Sag 17.9 trine natal Mars 2.1; Jupiter Leo 24.5 sextile natal Moon 2.4. One-line read: first moonlight on last night's intention, and the words aspect is at its tightest; post the announcement today."
+      "body": "Details: Moon Cap 5.2, waxing crescent 2%, elong 16.3. Neptune R Aries 2.0 trine natal Venus 0.9; Saturn R Aries 10.8 trine natal Sun 1.7; Mercury Sag 4.9 trine natal Venus 2.1 (fading, still works); Venus Scorpio 5.0 square natal Venus 2.1; Jupiter Leo 24.5 sextile natal Moon 2.4; Sun Sag 18.9 trine natal Mars 3.1; Uranus R Gemini 5.7 sextile natal Venus 2.9. One-line read: Capricorn moon for a heads-down day; close one open loop and let the steady aspects do the heavy lifting."
     },
     {
       "h": "Job leads",
       "items": [
-        "Zero new construction-dispatch leads, the 31st straight construction-only run",
-        "LinkedIn repeats only (Vulcan Asphalt Napa, Discount Plumbing out of scope, Express Flooring not dispatch); Indeed and Zip still behind their walls",
+        "LinkedIn throttled this morning's sweep (rate limit, blank page), couldn't read it; Wednesday's read showed repeats only (Vulcan Napa, Discount Plumbing, Express Flooring)",
+        "Indeed and Zip still behind their walls; zero new construction-dispatch leads confirmed",
         "Tracker holds 49 awaiting review"
       ]
     },
@@ -40,18 +40,19 @@
     {
       "h": "Local news",
       "items": [
-        "Pittsburg swore in its 2027 council and picked Juan Banales as mayor, Jelani Killings as vice mayor; the ceremony honored 30-year City Clerk Alice Evenson and departing Councilmember Angelica Lopez",
-        "Carried: the Monday fatal SR-4 tanker crash near Discovery Bay (sulfur tanker overturned, one driver killed); closures have cleared but the corridor story is still developing",
-        "Carried: ICE activity reports continue across East County"
+        "Contra Costa News follows its Brentwood editorial with 'Common Courtesy Apparently Optional in Brentwood' (Dec 9): the council gave departing planning commissioners no send-off, the paper calls for accountability on city appointments",
+        "Antioch flooding alert lifted, all clear; the County Fairgrounds is asking contractors and residents for clean fill dirt to build a protective berm",
+        "Antioch High soccer lost 1-0 to Foothill on Wednesday, third straight loss; next game Tuesday at Emerald, 6pm",
+        "Carried: ICE activity reports continue across East County, city leaders reaffirming they don't assist with enforcement"
       ]
     },
     {
       "h": "Ease into the day",
       "items": [
-        "Easy win: iron day, the 9am reminder fires; take it with breakfast",
-        "1. Granite day three of week two, San Ramon: drive aspect still running, the week's building",
-        "2. Post the LinkedIn announcement, Mercury trine Venus is the best words day of the week and the kit is waiting",
-        "3. Frost morning round two: 36-37F at dawn, scrape before you roll",
+        "Easy win: no frost this morning, roll out without the windshield scrape",
+        "1. Granite day four of week two, San Ramon: Capricorn moon is a work-day moon, lean in",
+        "2. Close the loop: the LinkedIn announcement, the words aspect is fading but still in orb, last easy day",
+        "3. First frost-free morning of the week, enjoy the drive",
         "Then on autopilot: 10am apply run, 3pm job-lead sweep, 5pm clarissadward.com site check, 6pm lead purge, 7pm apply run, 11:58pm autobiography check, 11:59pm journal review"
       ]
     },
