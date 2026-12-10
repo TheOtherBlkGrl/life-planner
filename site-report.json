@@ -1,21 +1,19 @@
 {
-  "updatedLocal": "Dec 8, 2026, 5:30 PM PT",
+  "updatedLocal": "Wed Dec 9, 2026, 5:15 PM PT",
   "last24h": {
-    "visits": 0,
-    "uniqueVisitors": 0,
-    "pageViews": 0,
-    "note": "quiet day; no page views in the last 24 hours"
+    "visits": 1,
+    "uniqueVisitors": 1,
+    "pageViews": 1
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
-    "visits": 10,
-    "pageViews": 120,
-    "topSource": "planner.clarissadward.com (90 page views, 75%); then www.clarissadward.com 20 and None (direct) 10 — referers sum exactly to 120",
+    "visits": 90,
+    "pageViews": 230,
     "resumeOpens": {
-      "total": 20,
-      "detail": "/Clarissa-Ward-Resume.html: 20 page views in the 30-day window (Nov 8-Dec 8)"
+      "total": 30,
+      "detail": "/Clarissa-Ward-Resume.html 30 PV / 20 visits; /resume-print-click not in top paths (0 shown)"
     },
     "printClicks": 0,
-    "note": "Dec 8 read is the first through a fully signed-in dashboard session, and it corrects the history: the pre-sign-in workaround route reads (Dec 6's 110/310, Dec 7's 100/290) look inflated; 10 visits / 120 page views is the true 30-day (Nov 8-Dec 8) baseline. Every breakdown reconciles exactly: referers 90+20+10=120, hosts planner 90 + www 30 = 120, paths /worm-tracker.html 30 + /v3.html 30 + /conservatory.html 30 + /Clarissa-Ward-Resume.html 20 + / 10 = 120. The dashboard's daily series shows the planner activity clustered Nov 11-17, and the only visit burst is Fri Dec 5: 10 direct visits landing on www.clarissadward.com '/' (10 visits, 10 page views). /resume-print-click registers 0 page views this window."
+    "note": "30d window Nov 10-Dec 9, fully signed-in read. Totals 90 visits / 230 PV, and every panel reconciles to them: PV referers planner.clarissadward.com 130 + direct 60 + google 30 + www 10; PV hosts planner 160 + www 60 + bare 10; paths / 80, /v3.html 40, /Clarissa-Ward-Resume.html 30, /worm-tracker.html 20, /v2.html 20. Chart shows the traffic burst Nov 13-16 with only small bumps Nov 20, ~Dec 1, Dec 5, then quiet. CORRECTION: Dec 8's signed-in read (10 visits/120 PV) was the anomaly, not the Dec 3-7 100-140/290-410 family; today's panels agree with that earlier scale, so treat ~100 visits / ~230-300 PV per rolling 30d window as the real baseline. 10% sampling note applies to breakdown tables."
   }
 }
