@@ -1,19 +1,19 @@
 {
-  "updatedLocal": "Wed Dec 9, 2026, 5:15 PM PT",
+  "updatedLocal": "Thu Dec 10, 2026, 5:15 PM PT",
   "last24h": {
-    "visits": 1,
-    "uniqueVisitors": 1,
-    "pageViews": 1
+    "visits": 0,
+    "uniqueVisitors": 0,
+    "pageViews": 0
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
     "visits": 90,
-    "pageViews": 230,
+    "pageViews": 220,
     "resumeOpens": {
       "total": 30,
-      "detail": "/Clarissa-Ward-Resume.html 30 PV / 20 visits; /resume-print-click not in top paths (0 shown)"
+      "detail": "/Clarissa-Ward-Resume.html 30 PV; /resume-print-click not in top paths (0 shown)"
     },
     "printClicks": 0,
-    "note": "30d window Nov 10-Dec 9, fully signed-in read. Totals 90 visits / 230 PV, and every panel reconciles to them: PV referers planner.clarissadward.com 130 + direct 60 + google 30 + www 10; PV hosts planner 160 + www 60 + bare 10; paths / 80, /v3.html 40, /Clarissa-Ward-Resume.html 30, /worm-tracker.html 20, /v2.html 20. Chart shows the traffic burst Nov 13-16 with only small bumps Nov 20, ~Dec 1, Dec 5, then quiet. CORRECTION: Dec 8's signed-in read (10 visits/120 PV) was the anomaly, not the Dec 3-7 100-140/290-410 family; today's panels agree with that earlier scale, so treat ~100 visits / ~230-300 PV per rolling 30d window as the real baseline. 10% sampling note applies to breakdown tables."
+    "note": "30d window Nov 11-Dec 10, fully signed-in read, panels all reconcile: PV referers planner.clarissadward.com 120 + direct 60 + google 30 + www 10; PV hosts planner 150 + www 60 + bare 10; paths / 80, /v3.html 40, /Clarissa-Ward-Resume.html 30, /worm-tracker.html 20, /conservatory.html 20. Matches the Dec 9 read (90/230, Nov 10-Dec 9 window), confirming the Dec 9 correction: the ~90-visit/220-410 PV scale is the real baseline; Dec 8's 10/120 read was the anomaly. Traffic still clustered Nov 11-16 and Dec 5, quiet Dec 7-10. 10% sampling note applies to breakdown tables."
   }
 }
