@@ -1,19 +1,19 @@
 {
-  "updatedLocal": "Thu Dec 10, 2026, 5:15 PM PT",
+  "updatedLocal": "Fri Dec 11, 2026, 5:12 PM PT",
   "last24h": {
-    "visits": 0,
-    "uniqueVisitors": 0,
-    "pageViews": 0
+    "visits": 2,
+    "uniqueVisitors": 2,
+    "pageViews": 8
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
-    "visits": 90,
+    "visits": 100,
     "pageViews": 220,
     "resumeOpens": {
       "total": 30,
-      "detail": "/Clarissa-Ward-Resume.html 30 PV; /resume-print-click not in top paths (0 shown)"
+      "detail": "/Clarissa-Ward-Resume.html 30 PV; /resume-logistics.html 10 PV (first appearance in top paths); /resume-print-click not in top paths (0 shown)"
     },
     "printClicks": 0,
-    "note": "30d window Nov 11-Dec 10, fully signed-in read, panels all reconcile: PV referers planner.clarissadward.com 120 + direct 60 + google 30 + www 10; PV hosts planner 150 + www 60 + bare 10; paths / 80, /v3.html 40, /Clarissa-Ward-Resume.html 30, /worm-tracker.html 20, /conservatory.html 20. Matches the Dec 9 read (90/230, Nov 10-Dec 9 window), confirming the Dec 9 correction: the ~90-visit/220-410 PV scale is the real baseline; Dec 8's 10/120 read was the anomaly. Traffic still clustered Nov 11-16 and Dec 5, quiet Dec 7-10. 10% sampling note applies to breakdown tables."
+    "note": "30d window Nov 12-Dec 11, fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 90 + direct 70 + google 30 + www 30; PV hosts planner 120 + www 90 + bare 10; paths / 90, /v3.html 40, /Clarissa-Ward-Resume.html 30, /worm-tracker.html 20, /resume-logistics.html 10; country US 200 + China 10 + UK 10. Continues the ~100-visit/220-410 PV baseline from the Dec 9-10 reads; visits ticked 90 to 100 as the window slid forward. 24h 2 visits/8 PV is the first nonzero 24h read since Dec 6. /resume-logistics.html (a resume variant page) showed up in the top-5 paths for the first time (10 views). Print clicks still 0. Traffic still clustered Nov 12-16 and Dec 3-5, quiet otherwise. 10% sampling note applies to breakdown tables."
   }
 }
