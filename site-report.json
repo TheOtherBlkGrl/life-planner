@@ -1,19 +1,19 @@
 {
-  "updatedLocal": "Fri Dec 11, 2026, 5:12 PM PT",
+  "updatedLocal": "Sat Dec 12, 2026, 5:17 PM PT",
   "last24h": {
-    "visits": 2,
-    "uniqueVisitors": 2,
-    "pageViews": 8
+    "visits": 0,
+    "uniqueVisitors": 0,
+    "pageViews": 0
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
-    "visits": 100,
-    "pageViews": 220,
+    "visits": 70,
+    "pageViews": 190,
     "resumeOpens": {
-      "total": 30,
-      "detail": "/Clarissa-Ward-Resume.html 30 PV; /resume-logistics.html 10 PV (first appearance in top paths); /resume-print-click not in top paths (0 shown)"
+      "total": 10,
+      "detail": "/Clarissa-Ward-Resume.html 10 PV; /resume-logistics.html 10 PV (second day in top paths); /resume-print-click not in top paths (0 shown)"
     },
     "printClicks": 0,
-    "note": "30d window Nov 12-Dec 11, fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 90 + direct 70 + google 30 + www 30; PV hosts planner 120 + www 90 + bare 10; paths / 90, /v3.html 40, /Clarissa-Ward-Resume.html 30, /worm-tracker.html 20, /resume-logistics.html 10; country US 200 + China 10 + UK 10. Continues the ~100-visit/220-410 PV baseline from the Dec 9-10 reads; visits ticked 90 to 100 as the window slid forward. 24h 2 visits/8 PV is the first nonzero 24h read since Dec 6. /resume-logistics.html (a resume variant page) showed up in the top-5 paths for the first time (10 views). Print clicks still 0. Traffic still clustered Nov 12-16 and Dec 3-5, quiet otherwise. 10% sampling note applies to breakdown tables."
+    "note": "30d window Nov 13-Dec 12 (UTC days), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 90 (47%) + direct 60 + www 30 + google 10; PV hosts planner 110 + www 70 + bare 10; paths / 80, /v3.html 40, /worm-tracker.html 20, /resume-logistics.html 10, /Clarissa-Ward-Resume.html 10; country US 170 + China 10 + UK 10. Totals fell from yesterday's 100/220 because the Nov 12 traffic burst (30 visits/40 PV) slid out of the 30-day window; the mid-Nov cluster is now mostly off-chart, quiet since early Dec. Resume main page opens dropped 30 to 10 for the same window-slide reason; /resume-logistics.html held at 10. Print clicks still 0. 10% sampling note applies to breakdown tables."
   }
 }
