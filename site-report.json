@@ -1,9 +1,9 @@
 {
-  "updatedLocal": "Sat Dec 12, 2026, 5:17 PM PT",
+  "updatedLocal": "Sun Dec 13, 2026, 5:17 PM PT",
   "last24h": {
-    "visits": 0,
-    "uniqueVisitors": 0,
-    "pageViews": 0
+    "visits": 1,
+    "uniqueVisitors": 1,
+    "pageViews": 1
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
@@ -11,9 +11,9 @@
     "pageViews": 190,
     "resumeOpens": {
       "total": 10,
-      "detail": "/Clarissa-Ward-Resume.html 10 PV; /resume-logistics.html 10 PV (second day in top paths); /resume-print-click not in top paths (0 shown)"
+      "detail": "/Clarissa-Ward-Resume.html 10 PV; /resume-logistics.html 10 PV (third day running in top paths); /resume-print-click not in top paths (0 shown)"
     },
     "printClicks": 0,
-    "note": "30d window Nov 13-Dec 12 (UTC days), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 90 (47%) + direct 60 + www 30 + google 10; PV hosts planner 110 + www 70 + bare 10; paths / 80, /v3.html 40, /worm-tracker.html 20, /resume-logistics.html 10, /Clarissa-Ward-Resume.html 10; country US 170 + China 10 + UK 10. Totals fell from yesterday's 100/220 because the Nov 12 traffic burst (30 visits/40 PV) slid out of the 30-day window; the mid-Nov cluster is now mostly off-chart, quiet since early Dec. Resume main page opens dropped 30 to 10 for the same window-slide reason; /resume-logistics.html held at 10. Print clicks still 0. 10% sampling note applies to breakdown tables."
+    "note": "30d window Nov 14-Dec 13 (UTC chart anchor), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 90 (47%) + direct 60 + www 30 + google 10; PV hosts planner 110 + www 70 + bare 10; paths / 80, /v3.html 40, /worm-tracker.html 20, /resume-logistics.html 10, /Clarissa-Ward-Resume.html 10; country US 170 + China 10 + UK 10. Totals held flat at 70/190 even as the window slid one day past the Nov 13 zero day and despite the single 24h visit, which the 10% sampled totals did not register. 24h 1 visit/1 PV, first traffic since Dec 11 (2/8), landing near 4am PT today. Mid-Nov cluster now down to Nov 14-17 plus a Nov 20-21 bump; quiet since early Dec otherwise. Print clicks still 0. 10% sampling note applies to breakdown tables."
   }
 }
