@@ -1,19 +1,19 @@
 {
-  "updatedLocal": "Sun Dec 13, 2026, 5:17 PM PT",
+  "updatedLocal": "Mon Dec 14, 2026, 5:06 PM PT",
   "last24h": {
-    "visits": 1,
-    "uniqueVisitors": 1,
-    "pageViews": 1
+    "visits": 14,
+    "uniqueVisitors": 14,
+    "pageViews": 18
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
-    "visits": 70,
-    "pageViews": 190,
+    "visits": 60,
+    "pageViews": 150,
     "resumeOpens": {
       "total": 10,
-      "detail": "/Clarissa-Ward-Resume.html 10 PV; /resume-logistics.html 10 PV (third day running in top paths); /resume-print-click not in top paths (0 shown)"
+      "detail": "/Clarissa-Ward-Resume.html 10 PV; /resume-logistics.html 10 PV; /resume-dispatch.html 10 PV (new in top-5); /resume-print-click not in top-5 (0 shown)"
     },
     "printClicks": 0,
-    "note": "30d window Nov 14-Dec 13 (UTC chart anchor), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 90 (47%) + direct 60 + www 30 + google 10; PV hosts planner 110 + www 70 + bare 10; paths / 80, /v3.html 40, /worm-tracker.html 20, /resume-logistics.html 10, /Clarissa-Ward-Resume.html 10; country US 170 + China 10 + UK 10. Totals held flat at 70/190 even as the window slid one day past the Nov 13 zero day and despite the single 24h visit, which the 10% sampled totals did not register. 24h 1 visit/1 PV, first traffic since Dec 11 (2/8), landing near 4am PT today. Mid-Nov cluster now down to Nov 14-17 plus a Nov 20-21 bump; quiet since early Dec otherwise. Print clicks still 0. 10% sampling note applies to breakdown tables."
+    "note": "30d window Nov 15-Dec 14 (chart anchored Nov 15 00:00 UTC), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 60 (40%) + direct 50 + www 30 + google 10; PV hosts planner 80 + www 60 + bare 10; paths / 70, /v3.html 30, /resume-logistics.html 10, /Clarissa-Ward-Resume.html 10, /resume-dispatch.html 10; country US 130 + China 10 + UK 10. Totals fell 70/190 -> 60/150 exactly as the Nov 14-15 burst (10 visits/40 PV) slid out of the window, but the 30d aggregates do not yet reflect the lively last 24h (14 visits/18 PV across Dec 13 evening-Dec 14 afternoon), which the overview chart still shows flat for Dec 5-13; reading the discrepancy as RUM aggregation lag behind the live 24h read. 24h is the busiest day since early Dec, mostly direct/planner traffic. Print clicks still 0. 10% sampling note applies to breakdown tables."
   }
 }
