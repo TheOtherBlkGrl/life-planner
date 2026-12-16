@@ -1,65 +1,66 @@
 {
-  "updatedLocal": "Tue Dec 15, 2026, 5:30 AM PT",
-  "headline": "Tuesday, Dec 15. Back in San Ramon for week three, sunny again, with the one cold commute window of the day.",
+  "updatedLocal": "Wed Dec 16, 2026, 5:35 AM PT",
+  "headline": "Wednesday, Dec 16. Freezing start, mild middle, clouds roll in tonight.",
   "sections": [
     {
       "h": "Weather",
+      "lead": "Frost window 5-9am, feels like 30. Peak 59F at 2-3pm, clouds after dark.",
       "items": [
-        "Tue (today) sunny 55/39, N breeze 4 mph gusting 13, 0% rain",
-        "Frost note: 5-7am dips to 34F, the day's only freeze; your 6:30-7:50am drive window sits 34-37F, watch for slick spots",
-        "7-day: Wed Dec 16 partly sunny 52/40 | Thu Dec 17 mostly cloudy 50/40 | Fri Dec 18 partly sunny 51/39 | Sat Dec 19 mostly cloudy 48/39; Sun Dec 20 light rain 50/37, first rain signal",
-        "Hourly: 5-8am 34-37F; 12-4pm 51-58F, peak 58F at 3pm; evening 52F at 5pm, 48F by 7pm"
+        "Today: partly sunny 53/36, 0% rain, light NNE breeze",
+        "5-9am sits at 35-37F (feels 30) - scrape the windshield if driving early",
+        "Hourly: 10am 43, noon 54, 2-3pm 59 peak, 5pm 52, 8pm 44, 10pm 44",
+        "Thu mostly cloudy 51/40; Fri partly sunny 53/39; Sat 50/39",
+        "Sun Dec 20: first real rain shot, 40% with gusts to 19 mph; Mon clears, sunny 54/39"
       ]
     },
     {
       "h": "Your sky",
-      "lead": "The moon slid into Pisces overnight (waxing crescent 36%), and Venus sits one click from an exact square to your natal Sun, the tightest transit of the week.",
+      "lead": "First-quarter moon in Pisces trine your Mercury: gut and words are synced today.",
       "items": [
-        "Venus square natal Sun (0.4, essentially exact): one day of charm-with-friction, watch the money and the flattery, don't spend to feel better",
-        "Mercury trine natal Mars (2.8): words plus drive, a clean day to push a call or a claim",
-        "Saturn trine natal Sun (1.7): the steady-building thread keeps holding",
-        "How to use it: Pisces moon runs soft and drift-prone; ride the routine, let the board and the schedule carry you, save decisions with stakes for when the moon steadies"
-      ],
-      "body": "Details: Moon Pisces 7.9, waxing crescent 36%, elong 74. Venus Scorpio 8.8 square natal Sun 0.4; Mercury Sag 13.0 trine natal Mars 2.8; Saturn Aries 10.8 trine natal Sun 1.7; Sun Sag 23.9 sextile natal Moon 3.1; Neptune Aries 2.0 trine natal Venus 0.9; Jupiter R Leo 24.5 sextile natal Moon 2.5; Uranus R Gemini 5.6 sextile natal Venus 2.7; Moon Pisces 7.9 sextile natal Asc 4.0. One-line read: soft Pisces day, exact Venus-Sun square, guard the wallet and the ego, lean on routine."
+        "Moon Pisces 21 trine natal Mercury Cancer 20.7 (0.4 orb) - trust the read you get before the data confirms it",
+        "Venus Scorpio 9 square your Leo Sun (0.9 orb, still on) - people-and-money asks landing on a tight day; hold the boundary",
+        "Mercury Sag 14 trine natal Mars Leo 16.5 (1.8 orb) - quick confident words, useful on the dispatch board",
+        "Saturn Aries 10.8 trine your Sun - what you build carefully today sticks",
+        "Use it: if a board decision feels right at 8am, commit it before noon while the moon-Mercury trine is exact"
+      ]
     },
     {
       "h": "Job leads",
+      "lead": "Nothing new in the construction-dispatch lane this morning.",
       "items": [
-        "LinkedIn read clean: same three repeats only (Vulcan Materials Asphalt Dispatcher Napa ~1wk, Discount Plumbing Rooter Services Dispatcher Daly City ~1wk, Express Flooring Installation Coordinator Hayward ~3wk), detail page rate-limited",
-        "Indeed and Zip still behind their walls",
-        "Tracker holds 49 awaiting review, zero new construction-dispatch leads"
+        "38th straight quiet run: LinkedIn shows the same repeats, Indeed and Zip still wall the sweep",
+        "Nothing new queued on the Job Hunt tab; tracker holds at 49 awaiting your Apply/Reject"
       ]
     },
     {
       "h": "Interview watch",
       "items": [
-        "No new mail, nothing from the trackers"
+        "Inbox quiet: no recruiter threads in two days"
       ]
     },
     {
       "h": "Local news",
       "items": [
-        "16-year-old shot in the torso Sunday night ~8:40pm on Sunflower Drive, stable at a trauma center, no suspect named",
-        "County Board of Supervisors votes Tue Dec 15 on up to $1.2M in office furniture for a new Concord location",
-        "Carried: Friday's fatal shooting near Hudson Court stays APD's open case (tips: Det. Becerra, (925) 779-6937); ICE activity reports continue across East County"
+        "CHP shootout Tuesday morning at Black Diamond Dr and Lone Tree Way: suspect dead, officer wounded (East Bay Times)",
+        "PG&E plans hundreds of California job cuts, 100+ of them Bay Area",
+        "Mount Diablo USD's suspended leader Darnise Williams is challenging her administrative leave in court",
+        "CHP hosts a virtual seminar today on public-safety dispatcher jobs (not your lane, but local)"
       ]
     },
     {
       "h": "Ease into the day",
+      "lead": "Easy win: iron day, take it with the 9am reminder.",
       "items": [
-        "Easy win: get out the door by 6:30 and beat the bridge-and-680 grind",
-        "1. San Ramon office day, week three day 2, after the first WFH Monday went well",
-        "2. 10am apply run (autopilot)",
-        "3. Heads-up: Expense Report Due Thu Dec 17 (all-day, on your calendar), two days out",
-        "Then on autopilot: 3pm job-lead sweep, 5pm clarissadward.com site check, 6pm lead purge, 7pm apply run, 11:58pm autobiography check, 11:59pm journal review",
-        "Iron day is Wednesday, not today"
+        "DE 2501: Part A in black ink, tear off Part B pages 5-7 for Kaiser, mail the packet to EDD",
+        "Expense Report due tomorrow (Thu Dec 17)",
+        "AT&T bill due today on the shared calendar",
+        "Routine today: 10am + 7pm apply runs, 3pm sweep, 5pm analytics, 11:58pm journal check"
       ]
     },
     {
       "h": "Family day ahead",
       "items": [
-        "Tony's and Family calendars are quiet",
-        "AT&T bill lands Wednesday on the shared calendar ($402.52 last cycle); the Friday offer to pay it still stands, no pressure"
+        "Tony's and Family calendars are clear; the only shared item is the AT&T due date"
       ]
     }
   ]
