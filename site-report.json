@@ -1,19 +1,19 @@
 {
-  "updatedLocal": "Mon Dec 14, 2026, 5:06 PM PT",
+  "updatedLocal": "Tue Dec 15, 2026, 5:12 PM PT",
   "last24h": {
-    "visits": 14,
-    "uniqueVisitors": 14,
-    "pageViews": 18
+    "visits": 0,
+    "uniqueVisitors": 0,
+    "pageViews": 0
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
-    "visits": 60,
-    "pageViews": 150,
+    "visits": 50,
+    "pageViews": 120,
     "resumeOpens": {
-      "total": 10,
-      "detail": "/Clarissa-Ward-Resume.html 10 PV; /resume-logistics.html 10 PV; /resume-dispatch.html 10 PV (new in top-5); /resume-print-click not in top-5 (0 shown)"
+      "total": 0,
+      "detail": "/Clarissa-Ward-Resume.html not in top-5 this window (0 shown); /resume-logistics.html 10 PV; /resume-dispatch.html 10 PV"
     },
-    "printClicks": 0,
-    "note": "30d window Nov 15-Dec 14 (chart anchored Nov 15 00:00 UTC), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 60 (40%) + direct 50 + www 30 + google 10; PV hosts planner 80 + www 60 + bare 10; paths / 70, /v3.html 30, /resume-logistics.html 10, /Clarissa-Ward-Resume.html 10, /resume-dispatch.html 10; country US 130 + China 10 + UK 10. Totals fell 70/190 -> 60/150 exactly as the Nov 14-15 burst (10 visits/40 PV) slid out of the window, but the 30d aggregates do not yet reflect the lively last 24h (14 visits/18 PV across Dec 13 evening-Dec 14 afternoon), which the overview chart still shows flat for Dec 5-13; reading the discrepancy as RUM aggregation lag behind the live 24h read. 24h is the busiest day since early Dec, mostly direct/planner traffic. Print clicks still 0. 10% sampling note applies to breakdown tables."
+    "printClicks": 10,
+    "note": "30d window Nov 16-Dec 15 (chart anchored Nov 16 00:00 UTC), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 50 (42%) + direct 40 + www 20 + google 10; PV hosts planner 60 + www 50 + bare 10; paths / 60, /v3.html 30, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10. Totals fell 60/150 -> 50/120 exactly as Nov 15's 10 visits/30 PV slid out of the window. Notable: /resume-print-click shows 10 PV in the top-5, the first nonzero print-click read in a signed-in session, while the main resume path dropped out of the top-5. The 24h panel read 0/0 (verified by screenshot after multiple waits), and the Dec 14 activity (14/18 read yesterday) still has not landed in these sampled 30d aggregates, which chart flat after the Dec 4-5 spike; lag pattern persists. 10% sampling note applies to breakdown tables."
   }
 }
