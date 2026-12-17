@@ -1,66 +1,66 @@
 {
-  "updatedLocal": "Wed Dec 16, 2026, 5:35 AM PT",
-  "headline": "Wednesday, Dec 16. Freezing start, mild middle, clouds roll in tonight.",
+  "updatedLocal": "Thu Dec 17, 2026, 5:30 AM PT",
+  "headline": "Thursday, Dec 17. Another frost start, then the mildest afternoon of the stretch, clear night.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Frost window 5-9am, feels like 30. Peak 59F at 2-3pm, clouds after dark.",
+      "lead": "Frost mornings hold through the weekend, then Sunday rain firms up.",
       "items": [
-        "Today: partly sunny 53/36, 0% rain, light NNE breeze",
-        "5-9am sits at 35-37F (feels 30) - scrape the windshield if driving early",
-        "Hourly: 10am 43, noon 54, 2-3pm 59 peak, 5pm 52, 8pm 44, 10pm 44",
-        "Thu mostly cloudy 51/40; Fri partly sunny 53/39; Sat 50/39",
-        "Sun Dec 20: first real rain shot, 40% with gusts to 19 mph; Mon clears, sunny 54/39"
-      ]
+        "Today: partly sunny 52/38, rain 0%, barely any wind",
+        "5-8am 35-39F, feels-like 29: one more windshield morning",
+        "Afternoon peak 56F at 3-4pm, clear night",
+        "Fri 53/40 partly sunny; Sat 50/40 mostly cloudy",
+        "Sun Dec 20: rain odds up to 60%, gusts to 25 mph (up from 40% yesterday)",
+        "Mon breezy but sunny 50/37; Tue sunny 51/36"
+      ],
+      "body": "NWS says the cold-morning pattern keeps running across the East Bay valleys. Hourly: 5-8am 35-39, 10am 42, noon 51, 2pm 55, 3-4pm 56, 5pm 51, 8pm 48, 10pm 49."
     },
     {
       "h": "Your sky",
-      "lead": "First-quarter moon in Pisces trine your Mercury: gut and words are synced today.",
+      "lead": "Fire is back: Aries moon trines your Leo Venus and Sun, and Mercury trine Mars is nearly exact.",
       "items": [
-        "Moon Pisces 21 trine natal Mercury Cancer 20.7 (0.4 orb) - trust the read you get before the data confirms it",
-        "Venus Scorpio 9 square your Leo Sun (0.9 orb, still on) - people-and-money asks landing on a tight day; hold the boundary",
-        "Mercury Sag 14 trine natal Mars Leo 16.5 (1.8 orb) - quick confident words, useful on the dispatch board",
-        "Saturn Aries 10.8 trine your Sun - what you build carefully today sticks",
-        "Use it: if a board decision feels right at 8am, commit it before noon while the moon-Mercury trine is exact"
-      ]
+        "Plain read: yesterday's Pisces fog lifts, get-up-and-go returns",
+        "Your voice is the sharpest tool today: fast, clear, persuasive",
+        "Moon drifts toward Saturn by evening: make calls before 5pm, wrap up after",
+        "Venus still squares your Leo Sun (1.7): money-and-people asks lean on you, boundary holds"
+      ],
+      "body": "Moon Aries 4 trine natal Venus Leo 2.7 (orb 1.5) and natal Sun Leo 8.7 (orb 4.5); Mercury Sag 16 trine natal Mars Leo 16.5 (orb 0.1); Venus Scorpio 10 square natal Sun (orb 1.7), opposite Asc (orb 1.5); Saturn Aries 10.8 trine natal Sun (orb 2.1); Moon conjunct transiting Neptune (orb 2.2). Summary: commit the big calls before dinner, use your voice for the firm ones."
     },
     {
       "h": "Job leads",
-      "lead": "Nothing new in the construction-dispatch lane this morning.",
+      "lead": "Nothing new in the construction-dispatch lane, 39th straight quiet run.",
       "items": [
-        "38th straight quiet run: LinkedIn shows the same repeats, Indeed and Zip still wall the sweep",
-        "Nothing new queued on the Job Hunt tab; tracker holds at 49 awaiting your Apply/Reject"
-      ]
-    },
-    {
-      "h": "Interview watch",
-      "items": [
-        "Inbox quiet: no recruiter threads in two days"
+        "LinkedIn repeats only; Indeed and ZipRecruiter still wall the sweep",
+        "Tracker holds at 49 leads awaiting your calls on the Job Hunt tab",
+        "Interview watch: inbox quiet, no recruiter threads in 2 days"
       ]
     },
     {
       "h": "Local news",
+      "lead": "Four quick ones.",
       "items": [
-        "CHP shootout Tuesday morning at Black Diamond Dr and Lone Tree Way: suspect dead, officer wounded (East Bay Times)",
-        "PG&E plans hundreds of California job cuts, 100+ of them Bay Area",
-        "Mount Diablo USD's suspended leader Darnise Williams is challenging her administrative leave in court",
-        "CHP hosts a virtual seminar today on public-safety dispatcher jobs (not your lane, but local)"
+        "Truck crashed into a Pleasant Hill business Wed; an 88-year-old was injured (ABC7)",
+        "Antioch High soccer took its first win of the season, 3-2 over Emerald on Tuesday",
+        "Neighbors giving away free household items this week; Animal Services running $35 adoptions at 300 L St, doors open 10am",
+        "NWS cold-morning advisory continues for East Bay valleys"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "Easy win: iron day, take it with the 9am reminder.",
+      "lead": "Expense Report is due today, knock it out first.",
       "items": [
-        "DE 2501: Part A in black ink, tear off Part B pages 5-7 for Kaiser, mail the packet to EDD",
-        "Expense Report due tomorrow (Thu Dec 17)",
-        "AT&T bill due today on the shared calendar",
-        "Routine today: 10am + 7pm apply runs, 3pm sweep, 5pm analytics, 11:58pm journal check"
+        "Expense Report due today on your calendar",
+        "DE 2501 packet: Part A in black ink, Part B pages 5-7 to Kaiser, mail to EDD",
+        "Sherwin STD appeal packet is built and waiting on your signature, then it goes to Sedgwick",
+        "Routine: 10am and 7pm apply runs, 3pm sweep, 5pm analytics, 11:58pm journal check",
+        "No iron today, next one is Friday"
       ]
     },
     {
       "h": "Family day ahead",
+      "lead": "Quiet house on the books.",
       "items": [
-        "Tony's and Family calendars are clear; the only shared item is the AT&T due date"
+        "Tony's and the Family calendars are clear, nothing shared on the books"
       ]
     }
   ]
