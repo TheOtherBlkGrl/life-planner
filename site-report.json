@@ -1,19 +1,19 @@
 {
-  "updatedLocal": "Tue Dec 15, 2026, 5:12 PM PT",
+  "updatedLocal": "Wed Dec 16, 2026, 5:12 PM PT",
   "last24h": {
-    "visits": 0,
-    "uniqueVisitors": 0,
-    "pageViews": 0
+    "visits": 1,
+    "uniqueVisitors": 1,
+    "pageViews": 1
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
     "visits": 50,
-    "pageViews": 120,
+    "pageViews": 110,
     "resumeOpens": {
       "total": 0,
       "detail": "/Clarissa-Ward-Resume.html not in top-5 this window (0 shown); /resume-logistics.html 10 PV; /resume-dispatch.html 10 PV"
     },
     "printClicks": 10,
-    "note": "30d window Nov 16-Dec 15 (chart anchored Nov 16 00:00 UTC), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 50 (42%) + direct 40 + www 20 + google 10; PV hosts planner 60 + www 50 + bare 10; paths / 60, /v3.html 30, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10. Totals fell 60/150 -> 50/120 exactly as Nov 15's 10 visits/30 PV slid out of the window. Notable: /resume-print-click shows 10 PV in the top-5, the first nonzero print-click read in a signed-in session, while the main resume path dropped out of the top-5. The 24h panel read 0/0 (verified by screenshot after multiple waits), and the Dec 14 activity (14/18 read yesterday) still has not landed in these sampled 30d aggregates, which chart flat after the Dec 4-5 spike; lag pattern persists. 10% sampling note applies to breakdown tables."
+    "note": "30d window Nov 17-Dec 16 (chart anchored Nov 17 00:00 UTC), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 40 (36%) + direct 40 + www 20 + google 10; PV hosts planner 50 + www 50 + bare 10; paths / 60, /v3.html 20, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10; country US 90 + China 10 + UK 10. Totals: 50 visits/120 PV yesterday -> 50/110 as Nov 16's 10 PV slid out of the window (visits flat). The last 24h read 1 visit/1 page view, the first nonzero 24h read since Dec 14. /resume-print-click holds at 10 PV in the top-5 for a second straight day, while the main resume path stays out of the top-5. Dec 14-16 activity still has not landed in these sampled 30d aggregates, which chart flat after the Dec 4-5 spike; the sampling-lag pattern persists. 10% sampling note applies to breakdown tables."
   }
 }
