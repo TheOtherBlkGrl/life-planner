@@ -1,36 +1,35 @@
 {
-  "updatedLocal": "Thu Dec 17, 2026, 5:30 AM PT",
-  "headline": "Thursday, Dec 17. Another frost start, then the mildest afternoon of the stretch, clear night.",
+  "updatedLocal": "Fri Dec 18, 2026, 5:30 AM PT",
+  "headline": "Friday, Dec 18. Cloudy but the warmest afternoon of the week, freeze gone by afternoon, iron day.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Frost mornings hold through the weekend, then Sunday rain firms up.",
+      "lead": "Warmest afternoon of the stretch, then Sunday's rain eases a touch.",
       "items": [
-        "Today: partly sunny 52/38, rain 0%, barely any wind",
-        "5-8am 35-39F, feels-like 29: one more windshield morning",
-        "Afternoon peak 56F at 3-4pm, clear night",
-        "Fri 53/40 partly sunny; Sat 50/40 mostly cloudy",
-        "Sun Dec 20: rain odds up to 60%, gusts to 25 mph (up from 40% yesterday)",
-        "Mon breezy but sunny 50/37; Tue sunny 51/36"
+        "Today: cloudy 56/38, rain 10%, light east breeze",
+        "5-8am 36-38F, feels 32: last cold scrape of the stretch, then it climbs fast",
+        "Afternoon peak 59F at 2-3pm, evening clears calm",
+        "Sat 52/41 cloudy; Sun Dec 20 light rain 55% (eased from 60%), gusts to 28 mph",
+        "Mon sunny and blustery 52/39; Tue sunny 52/37; Wed 50/36 under a full moon"
       ],
-      "body": "NWS says the cold-morning pattern keeps running across the East Bay valleys. Hourly: 5-8am 35-39, 10am 42, noon 51, 2pm 55, 3-4pm 56, 5pm 51, 8pm 48, 10pm 49."
+      "body": "Hourly: 5am 36, 6-8am 38, 10am 45, noon 55, 1pm 58, 2-3pm 59, 5pm 53, 8pm 46, 10pm 46."
     },
     {
       "h": "Your sky",
-      "lead": "Fire is back: Aries moon trines your Leo Venus and Sun, and Mercury trine Mars is nearly exact.",
+      "lead": "The Aries moon lands on your natal Mars: the sharpest momentum of the week.",
       "items": [
-        "Plain read: yesterday's Pisces fog lifts, get-up-and-go returns",
-        "Your voice is the sharpest tool today: fast, clear, persuasive",
-        "Moon drifts toward Saturn by evening: make calls before 5pm, wrap up after",
-        "Venus still squares your Leo Sun (1.7): money-and-people asks lean on you, boundary holds"
+        "Plain read: strong motor, split wheel, good ears",
+        "Midday push-pull: part wants to barrel ahead, part wants everyone comfortable",
+        "The fix is built in: moon trines Mercury, so talking it through resets the drift",
+        "Venus opposite your Ascendant (0.7): someone may lean on your patience, hold the boundary"
       ],
-      "body": "Moon Aries 4 trine natal Venus Leo 2.7 (orb 1.5) and natal Sun Leo 8.7 (orb 4.5); Mercury Sag 16 trine natal Mars Leo 16.5 (orb 0.1); Venus Scorpio 10 square natal Sun (orb 1.7), opposite Asc (orb 1.5); Saturn Aries 10.8 trine natal Sun (orb 2.1); Moon conjunct transiting Neptune (orb 2.2). Summary: commit the big calls before dinner, use your voice for the firm ones."
+      "body": "Moon Aries 17 trine natal Mars Leo 16.5 (orb 0.9), opposition natal Moon Libra 20.6 (orb 3.2), square natal Mercury (orb 3.3), trine transiting Mercury (orb 0.7); Mercury trine natal Mars (orb 1.6); Venus Scorpio 11 square natal Sun (2.5), opposite Asc (0.7); Saturn trine natal Sun (2.1). Summary: heavy lifting before noon, diplomacy after lunch, nothing new after dinner."
     },
     {
       "h": "Job leads",
-      "lead": "Nothing new in the construction-dispatch lane, 39th straight quiet run.",
+      "lead": "Nothing new in the construction-dispatch lane, 40th straight quiet run.",
       "items": [
-        "LinkedIn repeats only; Indeed and ZipRecruiter still wall the sweep",
+        "LinkedIn repeats; Indeed and ZipRecruiter still wall the sweep",
         "Tracker holds at 49 leads awaiting your calls on the Job Hunt tab",
         "Interview watch: inbox quiet, no recruiter threads in 2 days"
       ]
@@ -39,21 +38,21 @@
       "h": "Local news",
       "lead": "Four quick ones.",
       "items": [
-        "Truck crashed into a Pleasant Hill business Wed; an 88-year-old was injured (ABC7)",
-        "Antioch High soccer took its first win of the season, 3-2 over Emerald on Tuesday",
-        "Neighbors giving away free household items this week; Animal Services running $35 adoptions at 300 L St, doors open 10am",
-        "NWS cold-morning advisory continues for East Bay valleys"
+        "Antioch man, 67, pleaded guilty to a $7M Veterans Affairs fraud scheme (Local News Matters)",
+        "Antioch High basketball: Panthers beat Vintage 61-43 Thursday, fifth straight win, 10-2; road game at Mt. Diablo Sat 3pm",
+        "Powerful waves hit the Bay Area coast through the weekend",
+        "Garage sale with free items mixed in, Eagle Ridge, 7am-2pm today; PeppermINT the dog up for adoption at Animal Services on L St"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "Expense Report is due today, knock it out first.",
+      "lead": "Iron day, take it with the 9am reminder.",
       "items": [
-        "Expense Report due today on your calendar",
         "DE 2501 packet: Part A in black ink, Part B pages 5-7 to Kaiser, mail to EDD",
         "Sherwin STD appeal packet is built and waiting on your signature, then it goes to Sedgwick",
-        "Routine: 10am and 7pm apply runs, 3pm sweep, 5pm analytics, 11:58pm journal check",
-        "No iron today, next one is Friday"
+        "Four credit-file alerts naming a new account, still worth a look",
+        "No calendar events on any of your calendars today",
+        "Routine: 10am and 7pm apply runs, 3pm sweep, 5pm analytics, 11:58pm journal check"
       ]
     },
     {
