@@ -1,33 +1,34 @@
 {
-  "updatedLocal": "Fri Dec 18, 2026, 5:30 AM PT",
-  "headline": "Friday, Dec 18. Cloudy but the warmest afternoon of the week, freeze gone by afternoon, iron day.",
+  "updatedLocal": "Sat Dec 19, 2026, 5:30 AM PT",
+  "headline": "Saturday, Dec 19. Cloudy but dry, mild afternoon, and the rain holds off until Sunday.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Warmest afternoon of the stretch, then Sunday's rain eases a touch.",
+      "lead": "Dry Saturday, then two rain waves: Sunday, and a heavier one on Christmas Eve.",
       "items": [
-        "Today: cloudy 56/38, rain 10%, light east breeze",
-        "5-8am 36-38F, feels 32: last cold scrape of the stretch, then it climbs fast",
-        "Afternoon peak 59F at 2-3pm, evening clears calm",
-        "Sat 52/41 cloudy; Sun Dec 20 light rain 55% (eased from 60%), gusts to 28 mph",
-        "Mon sunny and blustery 52/39; Tue sunny 52/37; Wed 50/36 under a full moon"
+        "Today: cloudy 53/38, rain 10%, light southeast breeze",
+        "5-8am 36-38F, feels 30-34, then warms fast: peak 53-56F at 2-4pm",
+        "Sun Dec 20: light rain 55% day, 65% night (56/41), gusts to 31 mph",
+        "Mon sunny and blustery 52/39; Tue sunny 52/36; Wed 50/34 full moon",
+        "Thu Dec 24: heavy rain 75%, showers that night. Errands Monday or Tuesday"
       ],
-      "body": "Hourly: 5am 36, 6-8am 38, 10am 45, noon 55, 1pm 58, 2-3pm 59, 5pm 53, 8pm 46, 10pm 46."
+      "body": "Hourly: 5am 36, 6am 36, 8am 38, 10am 43, noon 50, 1pm 53, 2pm 55, 3pm 56, 5pm 50, 8pm 44, 10pm 44."
     },
     {
       "h": "Your sky",
-      "lead": "The Aries moon lands on your natal Mars: the sharpest momentum of the week.",
+      "lead": "The moon lands in Taurus, your rising sign, and Venus peaks opposite your Ascendant: feelings at the door today.",
       "items": [
-        "Plain read: strong motor, split wheel, good ears",
-        "Midday push-pull: part wants to barrel ahead, part wants everyone comfortable",
-        "The fix is built in: moon trines Mercury, so talking it through resets the drift",
-        "Venus opposite your Ascendant (0.7): someone may lean on your patience, hold the boundary"
+        "Steady, earthy get-it-done energy: moon trines Mars in Virgo, good for the portrait frame or garden",
+        "Venus opposite your Ascendant exact (0.2), relationships are the centerpiece of Saturday",
+        "Mercury sextile your moon (0.8): conversations run easy, one clear sentence beats a standoff",
+        "Neptune trine your Venus (0.7): a soft spot for anything that stirs feeling",
+        "Saturn trine your Sun (2.1): steady effort gets paid"
       ],
-      "body": "Moon Aries 17 trine natal Mars Leo 16.5 (orb 0.9), opposition natal Moon Libra 20.6 (orb 3.2), square natal Mercury (orb 3.3), trine transiting Mercury (orb 0.7); Mercury trine natal Mars (orb 1.6); Venus Scorpio 11 square natal Sun (2.5), opposite Asc (0.7); Saturn trine natal Sun (2.1). Summary: heavy lifting before noon, diplomacy after lunch, nothing new after dinner."
+      "body": "Waxing gibbous moon in Taurus 0. Full moon Wed Dec 23. Summary: grounding day, feelings at the door, words that work. One home project before Sunday's rain, and let the tender thread color the journal or the gift for Tony."
     },
     {
       "h": "Job leads",
-      "lead": "Nothing new in the construction-dispatch lane, 40th straight quiet run.",
+      "lead": "Nothing new in the construction-dispatch lane, 41st straight quiet run.",
       "items": [
         "LinkedIn repeats; Indeed and ZipRecruiter still wall the sweep",
         "Tracker holds at 49 leads awaiting your calls on the Job Hunt tab",
@@ -38,20 +39,20 @@
       "h": "Local news",
       "lead": "Four quick ones.",
       "items": [
-        "Antioch man, 67, pleaded guilty to a $7M Veterans Affairs fraud scheme (Local News Matters)",
-        "Antioch High basketball: Panthers beat Vintage 61-43 Thursday, fifth straight win, 10-2; road game at Mt. Diablo Sat 3pm",
-        "Powerful waves hit the Bay Area coast through the weekend",
-        "Garage sale with free items mixed in, Eagle Ridge, 7am-2pm today; PeppermINT the dog up for adoption at Animal Services on L St"
+        "Metal paddle flew off a BART train and hit another in the East Bay Thu, no injuries (NBC Bay Area)",
+        "CHP holiday enforcement is on, extra officers on California roads all weekend",
+        "Antioch freebies: furniture, holiday decor, a rehomed gecko (NewsBreak)",
+        "Animal Services on L St: $35 December adoption fees, open today 10am-5pm"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "Iron day, take it with the 9am reminder.",
+      "lead": "First dry Saturday in a while, grab anything outdoors.",
       "items": [
         "DE 2501 packet: Part A in black ink, Part B pages 5-7 to Kaiser, mail to EDD",
-        "Sherwin STD appeal packet is built and waiting on your signature, then it goes to Sedgwick",
+        "Sherwin STD appeal packet is built and waiting on your signature, then to Sedgwick",
         "Four credit-file alerts naming a new account, still worth a look",
-        "No calendar events on any of your calendars today",
+        "Monday: AT&T U-verse bill $322.92 lands due on the bill calendar",
         "Routine: 10am and 7pm apply runs, 3pm sweep, 5pm analytics, 11:58pm journal check"
       ]
     },
