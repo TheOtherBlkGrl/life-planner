@@ -1,9 +1,10 @@
 {
-  "updatedLocal": "Fri Dec 18, 2026, 5:09 PM PT",
+  "updatedLocal": "Sat Dec 19, 2026, 9:11 AM PT",
   "last24h": {
     "visits": 1,
     "uniqueVisitors": 1,
-    "pageViews": 1
+    "pageViews": 1,
+    "topSource": null
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
@@ -14,6 +15,6 @@
       "detail": "/Clarissa-Ward-Resume.html not in top-5 this window (0 shown); /resume-logistics.html 10 PV; /resume-dispatch.html 10 PV"
     },
     "printClicks": 10,
-    "note": "30d window Nov 18-Dec 18 (chart anchored Nov 18 00:00 UTC), fully signed-in read, panels reconcile: PV referers direct 40 (40%) + planner.clarissadward.com 30 + www 20 + google 10; PV hosts www 50 + planner 40 + bare 10; paths / 60, /resume-logistics.html 10, /resume-dispatch.html 10, /v3.html 10, /resume-print-click 10; country US 80 + China 10 + UK 10. Totals identical to yesterday's read (50/100): visits flat, PV flat, Dec 16-18 activity still not landed in the sampled 30d aggregates. Last 24h read 1 visit/1 page view, first nonzero 24h since Dec 16, spike around 12:00 PM PT Fri Dec 18. /resume-print-click holds at 10 PV in the top-5, fourth straight day. 10% sampling note applies to breakdown tables."
+    "note": "30d window Nov 19-Dec 19 (chart anchored Nov 21 00:00 UTC), fully signed-in read, panels reconcile: PV referers direct 40 (40%) + planner.clarissadward.com 30 + www 20 + google 10; PV hosts www 50 + planner 40 + bare 10; paths / 60, /resume-logistics.html 10, /resume-dispatch.html 10, /v3.html 10, /resume-print-click 10; country US 80 + China 10 + UK 10. Totals identical to the Dec 17 and Dec 18 reads (50/100): visits flat, PV flat, Dec 16-18 activity still not landed in the sampled 30d aggregates. Last 24h read 1 visit/1 page view, same Friday Dec 18 ~12:00 PM PT visit still inside the window, no new traffic since. /resume-print-click holds at 10 PV in the top-5, fifth straight day. 10% sampling note applies to breakdown tables."
   }
 }
