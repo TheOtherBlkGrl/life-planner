@@ -1,34 +1,35 @@
 {
-  "updatedLocal": "Sat Dec 19, 2026, 5:30 AM PT",
-  "headline": "Saturday, Dec 19. Cloudy but dry, mild afternoon, and the rain holds off until Sunday.",
+  "updatedLocal": "Sun Dec 20, 2026, 5:30 AM PT",
+  "headline": "Sunday, Dec 20. Rain finally lands tonight, dry and even warm midday, iron day.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Dry Saturday, then two rain waves: Sunday, and a heavier one on Christmas Eve.",
+      "lead": "Rain firmed to 75% for the day, but the hourly picture is kinder: dry and warm midday, rain only 5-9pm.",
       "items": [
-        "Today: cloudy 53/38, rain 10%, light southeast breeze",
-        "5-8am 36-38F, feels 30-34, then warms fast: peak 53-56F at 2-4pm",
-        "Sun Dec 20: light rain 55% day, 65% night (56/41), gusts to 31 mph",
-        "Mon sunny and blustery 52/39; Tue sunny 52/36; Wed 50/34 full moon",
-        "Thu Dec 24: heavy rain 75%, showers that night. Errands Monday or Tuesday"
+        "Morning dry, cold start 40-41 at 5-8am",
+        "Warm spike: 61F at noon, 58-60 through 3pm, warmest hour of the week",
+        "Rain arrives late: 18% at 3pm, 63% by 5pm, peak 71% at 6pm, clears to 8% by 9pm",
+        "Mon 51/39, 45% leftover shower, blustery; Tue sunny 52/36; Wed 49/34 full moon",
+        "Thu Christmas Eve eased to 35% day rain, heavy soak slid to Thu night; Fri Christmas 54/44, 35% light rain",
+        "Errands dry window: roughly 10am-3pm today"
       ],
-      "body": "Hourly: 5am 36, 6am 36, 8am 38, 10am 43, noon 50, 1pm 53, 2pm 55, 3pm 56, 5pm 50, 8pm 44, 10pm 44."
+      "body": "Wind peaks 19 mph at 7pm."
     },
     {
       "h": "Your sky",
-      "lead": "The moon lands in Taurus, your rising sign, and Venus peaks opposite your Ascendant: feelings at the door today.",
+      "lead": "The moon sits on your rising sign: everything feels closer to the skin today.",
       "items": [
-        "Steady, earthy get-it-done energy: moon trines Mars in Virgo, good for the portrait frame or garden",
-        "Venus opposite your Ascendant exact (0.2), relationships are the centerpiece of Saturday",
-        "Mercury sextile your moon (0.8): conversations run easy, one clear sentence beats a standoff",
-        "Neptune trine your Venus (0.7): a soft spot for anything that stirs feeling",
-        "Saturn trine your Sun (2.1): steady effort gets paid"
+        "Built for comfort, home, and slow hands-on work",
+        "Moon squares your Mars (2.1): couch vs to-do list; the dry noon-3pm window settles it",
+        "Moon opposite Venus (1.5): relationship weight peaks tonight, one clear sentence beats absorbing it",
+        "Mercury sextile your moon (0.9): conversations land easy",
+        "Saturn trine your Sun (2.2): steady effort gets paid"
       ],
-      "body": "Waxing gibbous moon in Taurus 0. Full moon Wed Dec 23. Summary: grounding day, feelings at the door, words that work. One home project before Sunday's rain, and let the tender thread color the journal or the gift for Tony."
+      "body": "Waxing gibbous moon in Taurus 14, full moon Wed Dec 23. Summary: skin-deep day, comfort with a spine, rain as the evening off switch. One satisfying project in the dry window, then let the rain close the day."
     },
     {
       "h": "Job leads",
-      "lead": "Nothing new in the construction-dispatch lane, 41st straight quiet run.",
+      "lead": "Nothing new in the construction-dispatch lane, 42nd straight quiet run.",
       "items": [
         "LinkedIn repeats; Indeed and ZipRecruiter still wall the sweep",
         "Tracker holds at 49 leads awaiting your calls on the Job Hunt tab",
@@ -37,28 +38,27 @@
     },
     {
       "h": "Local news",
-      "lead": "Four quick ones.",
+      "lead": "Three quick ones.",
       "items": [
-        "Metal paddle flew off a BART train and hit another in the East Bay Thu, no injuries (NBC Bay Area)",
-        "CHP holiday enforcement is on, extra officers on California roads all weekend",
-        "Antioch freebies: furniture, holiday decor, a rehomed gecko (NewsBreak)",
-        "Animal Services on L St: $35 December adoption fees, open today 10am-5pm"
+        "Sea lion wandered miles inland, rescued from an East Bay backyard Sat night, returned to the water (ABC7)",
+        "KTVU report: Santa Rita Jail in Dublin has the highest number of inmate deaths in the Bay Area",
+        "SoCal still digging out two weeks after the historic El Nino storm, as our rain rolls in tonight"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "First dry Saturday in a while, grab anything outdoors.",
+      "lead": "Iron day, take it with the 9am reminder.",
       "items": [
         "DE 2501 packet: Part A in black ink, Part B pages 5-7 to Kaiser, mail to EDD",
         "Sherwin STD appeal packet is built and waiting on your signature, then to Sedgwick",
         "Four credit-file alerts naming a new account, still worth a look",
-        "Monday: AT&T U-verse bill $322.92 lands due on the bill calendar",
+        "Monday: AT&T U-verse bill $322.92 comes due on the bill calendar",
         "Routine: 10am and 7pm apply runs, 3pm sweep, 5pm analytics, 11:58pm journal check"
       ]
     },
     {
       "h": "Family day ahead",
-      "lead": "Quiet house on the books.",
+      "lead": "Quiet rainy evening on the books.",
       "items": [
         "Tony's and the Family calendars are clear, nothing shared on the books"
       ]
