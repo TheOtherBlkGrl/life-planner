@@ -1,5 +1,5 @@
 {
-  "updatedLocal": "Sat Dec 19, 2026, 5:14 PM PT",
+  "updatedLocal": "Sun Dec 20, 2026, 5:13 PM PT",
   "last24h": {
     "visits": 0,
     "uniqueVisitors": 0,
@@ -7,13 +7,13 @@
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
-    "visits": 50,
-    "pageViews": 100,
+    "visits": 40,
+    "pageViews": 90,
     "resumeOpens": {
       "total": 0,
       "detail": "/Clarissa-Ward-Resume.html not in top-5 this window (0 shown); /resume-logistics.html 10 PV; /resume-dispatch.html 10 PV"
     },
     "printClicks": 10,
-    "note": "30d window Nov 20-Dec 19 (chart anchored Nov 20 00:00 UTC), fully signed-in read, panels reconcile: PV referers direct 40 (40%) + planner.clarissadward.com 30 + www 20 + google 10; PV hosts www 50 + planner 40 + bare 10; paths / 60, /resume-logistics.html 10, /resume-dispatch.html 10, /v3.html 10, /resume-print-click 10; country US 80 + China 10 + UK 10. Third straight read of 50/100: visits flat, PV flat, Dec 14-19 activity still not landed in the sampled 30d aggregates. Last 24h read 0 visits/0 page views, quiet Saturday. /resume-print-click holds at 10 PV in the top-5, fifth straight day. 10% sampling note applies to breakdown tables."
+    "note": "30d window Nov 20-Dec 20 (chart anchored Nov 20 00:00 UTC), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 30 + None (direct) 30 + www 20 + google 10; PV hosts planner 40 + www 40 + bare 10; paths / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /v3.html 10, /resume-print-click 10; country US 70 + China 10 + UK 10. FIRST MOVE in the totals in four days: 40/90, down 10 visits and 10 PV from Friday's 50/100 as older Nov data slid out of the window while Dec 14-20 traffic still has not landed in the sampled 30d aggregates. planner.clarissadward.com retakes the top referer spot at 30, tied with direct at 30, after direct held it Dec 17-19; planner's first day at the top since Dec 12. Last 24h read 0 visits/0 page views, quiet Sunday (last traffic was Friday around noon). /resume-print-click holds at 10 PV in the top-5, sixth straight day. 10% sampling note applies to breakdown tables."
   }
 }
