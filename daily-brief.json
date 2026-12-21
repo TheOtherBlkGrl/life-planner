@@ -1,66 +1,64 @@
 {
-  "updatedLocal": "Sun Dec 20, 2026, 5:30 AM PT",
-  "headline": "Sunday, Dec 20. Rain finally lands tonight, dry and even warm midday, iron day.",
+  "updatedLocal": "Mon Dec 21, 2026, 5:30 AM PT",
+  "headline": "Monday, Dec 21. Early showers clear out, then dry and clear all day. The calm before Thursday night's storm.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Rain firmed to 75% for the day, but the hourly picture is kinder: dry and warm midday, rain only 5-9pm.",
+      "lead": "Last showers fall 5-8am, then dry from 9am straight through. Clear cold night.",
       "items": [
-        "Morning dry, cold start 40-41 at 5-8am",
-        "Warm spike: 61F at noon, 58-60 through 3pm, warmest hour of the week",
-        "Rain arrives late: 18% at 3pm, 63% by 5pm, peak 71% at 6pm, clears to 8% by 9pm",
-        "Mon 51/39, 45% leftover shower, blustery; Tue sunny 52/36; Wed 49/34 full moon",
-        "Thu Christmas Eve eased to 35% day rain, heavy soak slid to Thu night; Fri Christmas 54/44, 35% light rain",
-        "Errands dry window: roughly 10am-3pm today"
-      ],
-      "body": "Wind peaks 19 mph at 7pm."
-    },
-    {
-      "h": "Your sky",
-      "lead": "The moon sits on your rising sign: everything feels closer to the skin today.",
-      "items": [
-        "Built for comfort, home, and slow hands-on work",
-        "Moon squares your Mars (2.1): couch vs to-do list; the dry noon-3pm window settles it",
-        "Moon opposite Venus (1.5): relationship weight peaks tonight, one clear sentence beats absorbing it",
-        "Mercury sextile your moon (0.9): conversations land easy",
-        "Saturn trine your Sun (2.2): steady effort gets paid"
-      ],
-      "body": "Waxing gibbous moon in Taurus 14, full moon Wed Dec 23. Summary: skin-deep day, comfort with a spine, rain as the evening off switch. One satisfying project in the dry window, then let the rain close the day."
-    },
-    {
-      "h": "Job leads",
-      "lead": "Nothing new in the construction-dispatch lane, 42nd straight quiet run.",
-      "items": [
-        "LinkedIn repeats; Indeed and ZipRecruiter still wall the sweep",
-        "Tracker holds at 49 leads awaiting your calls on the Job Hunt tab",
-        "Interview watch: inbox quiet, no recruiter threads in 2 days"
+        "Mon 21: 52/39, dry by 9am, clear night",
+        "Tue 22: 52/37, sunny, 5% rain",
+        "Wed 23: 50/37, cloudy, full moon",
+        "Thu 24: 50/37, dry Christmas Eve day, rain 70% overnight",
+        "Fri 25: 52/45, rain 70% on Christmas Day itself",
+        "Sat 26: 56/43, rain 75%, biggest dump of the stretch",
+        "Storm slid later: wet stretch is Thu night through Sat, plan the family dinner indoors"
       ]
     },
     {
-      "h": "Local news",
-      "lead": "Three quick ones.",
+      "h": "Your sky",
+      "lead": "Steady finish-what-you-started morning with a career nod at the end of the day. Midday may bring one friction moment; it passes by evening.",
       "items": [
-        "Sea lion wandered miles inland, rescued from an East Bay backyard Sat night, returned to the water (ABC7)",
-        "KTVU report: Santa Rita Jail in Dublin has the highest number of inmate deaths in the Bay Area",
-        "SoCal still digging out two weeks after the historic El Nino storm, as our rain rolls in tonight"
+        "Moon Taurus 28, waxing gibbous, trine natal MC orb 3.0",
+        "Moon square Pluto orb 0.2: one tense tug today, keep it short",
+        "Saturn Aries 10 trine natal Sun orb 2.2: quiet reliability keeps earning",
+        "Venus Scorpio 13 opposite natal Asc orb 1.9: people pull focus, hold your line",
+        "Mercury Sag 23 sextile natal Moon orb 2.6: conversations flow",
+        "How to use it: sign the STD appeal today, the career-quality step"
+      ]
+    },
+    {
+      "h": "Job leads",
+      "items": [
+        "43rd straight quiet sweep: 0 new construction-dispatch postings",
+        "Tracker holds at 49, nothing merged"
+      ]
+    },
+    {
+      "h": "News",
+      "items": [
+        "CHP Officer Karson Wheeler, 23, killed early Sunday on westbound Hwy 4 near Railroad Ave in Pittsburg, suspected DUI hit-and-run; flags at half-staff",
+        "Expect possible slowdowns near that Hwy 4 stretch today",
+        "SoCal storm system heads here Thu night into Sat",
+        "City of Antioch survey open on past cannabis laws' local effects"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "Iron day, take it with the 9am reminder.",
+      "lead": "Easy win: take the iron (reminder at 9).",
       "items": [
-        "DE 2501 packet: Part A in black ink, Part B pages 5-7 to Kaiser, mail to EDD",
-        "Sherwin STD appeal packet is built and waiting on your signature, then to Sedgwick",
-        "Four credit-file alerts naming a new account, still worth a look",
-        "Monday: AT&T U-verse bill $322.92 comes due on the bill calendar",
-        "Routine: 10am and 7pm apply runs, 3pm sweep, 5pm analytics, 11:58pm journal check"
+        "AT&T U-verse bill $322.92 due today",
+        "Sherwin-Williams STD appeal packet: your signature, then to Sedgwick",
+        "DE 2501 SDI paper packet still in motion",
+        "Also waiting: 4 credit-file alerts, portrait glass fix",
+        "Tonight's rhythm: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight"
       ]
     },
     {
-      "h": "Family day ahead",
-      "lead": "Quiet rainy evening on the books.",
+      "h": "Family",
       "items": [
-        "Tony's and the Family calendars are clear, nothing shared on the books"
+        "Tony's and Family calendars clear through Wednesday",
+        "Quiet stretch before the holiday"
       ]
     }
   ]
