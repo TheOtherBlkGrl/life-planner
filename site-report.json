@@ -1,19 +1,20 @@
 {
-  "updatedLocal": "Mon Dec 21, 2026, 5:12 PM PT",
+  "updatedLocal": "Tue Dec 22, 2026, 5:15 PM PT",
   "last24h": {
     "visits": 0,
     "uniqueVisitors": 0,
-    "pageViews": 0
+    "pageViews": 0,
+    "topSource": "None (quiet Tuesday)"
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
     "visits": 40,
-    "pageViews": 90,
+    "pageViews": 80,
     "resumeOpens": {
       "total": 0,
-      "detail": "/Clarissa-Ward-Resume.html 0 PV in window (confirmed by Path-equals filter, not just absent from top-5); /resume-logistics.html 10 PV; /resume-dispatch.html 10 PV; /v3.html 10 PV"
+      "detail": "/Clarissa-Ward-Resume.html"
     },
     "printClicks": 10,
-    "note": "30d window Nov 21-Dec 21 (chart anchored Nov 21 00:00 UTC), fully signed-in read, panels reconcile: PV referers planner.clarissadward.com 30 + None (direct) 30 + www 20 + google 10; paths / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /v3.html 10, /resume-print-click 10; country US 70 + China 10 + UK 10. Totals hold at 40/90 for a second straight day as the window slid one day forward; Dec 15-21 traffic still has not landed in the sampled 30d aggregates. planner.clarissadward.com and direct (None) stay tied at the top at 30 apiece, www 20, google 10. Last 24h read 0 visits/0 page views, quiet Monday. /resume-print-click holds at 10 PV in the top-5, seventh straight day; /Clarissa-Ward-Resume.html read 0 PV this window via Add filter > Path > equals. 10% sampling note applies to breakdown tables."
+    "note": "Window Nov 22-Dec 22. Down 10 PV as the window slid forward. Referers: direct (None) 30, www.clarissadward.com 20, planner.clarissadward.com 20, google 10. Paths: / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10 (8th straight day). Resume page 0 opens confirmed via Path-equals filter. Hosts: www 40, planner 30, bare 10. 10% sampling note applies."
   }
 }
