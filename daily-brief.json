@@ -1,63 +1,58 @@
 {
-  "updatedLocal": "Thu Dec 24, 2026, 5:30 AM PT",
-  "headline": "Thursday, Dec 24. Dry Christmas Eve day, then the first rain arrives tonight.",
+  "updatedLocal": "Fri Dec 25, 2026, 5:30 AM PT",
+  "headline": "Friday, Dec 25. Christmas Day, and it's the best weather window of the week.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Cold start 35 at 7am (feels 30), then the mildest afternoon of the week: 57 by 2pm, cloudy and calm. Rain moves in this evening: 12% at 8pm, 41% by 10pm, 75% overnight with half an inch and gusts to 25.",
+      "lead": "Overnight rain fades: 18% at 5am, gone by 9am. Mild, dry, mostly gray Christmas: 57 by 2pm, near-zero wind, dry through the evening. Light rain returns overnight (65%).",
       "items": [
-        "Thu 24: 50/37, dry day, rain 75% overnight",
-        "Fri 25: 54/45, Christmas Day partly sunny, light rain overnight",
-        "Sat 26: 54/43, rain 0.8 in, gusts 27, clears Saturday night",
-        "Sun 27: 52/43, dry day and night",
-        "Mon 28: 52/47, lighter rain 65%",
-        "Tue 29: 54/48, next heavy hit, 0.9 in, gusts 31 overnight",
-        "Improved since yesterday: Saturday softened, Sunday turned dry; king tides plus storm may flood coastal spots at high tide"
+        "Fri 25: 56/45, mild dry day, light rain overnight",
+        "Sat 26: 54/44, the soaker again 0.8 in, gusts 25, clears by night",
+        "Sun 27: 50/44, dry, gray, quiet",
+        "Mon 28: 51/46, heavy rain about an inch",
+        "Tue 29: 54/46, heavy overnight 1.4 in, gusts 35",
+        "Wed 30: 56/48, rain day and night, windy"
       ]
     },
     {
       "h": "Your sky",
-      "lead": "A warm heart with slightly heavy hands today: Saturn square Moon asks for small steady care, not big feelings. The Venus-Mars friction is exact, so any rub at the dinner table is about timing, not love. Your words carry grace, a good day for the card, the message, or the toast.",
+      "lead": "The Moon sits on your natal Mercury this morning: feelings and words in the same room, the best day of the week to say the warm thing out loud, the card, the call, the toast. The sky votes for the living room over work brain, and yesterday's friction softens by afternoon.",
       "items": [
-        "Moon Cancer 9 waning gibbous, square transiting Saturn orb 1.7",
-        "Venus Scorpio 16 square natal Mars orb 0.0, exact today",
+        "Moon Cancer 23 waning gibbous, conjunct natal Mercury orb 2.4",
+        "Moon opposite natal MC orb 2.0, square natal Moon orb 2.5",
+        "Venus Scorpio 17 square natal Mars orb 0.9, easing",
         "Saturn Aries 10 trine natal Sun orb 2.2",
-        "Neptune Aries 1 trine natal Venus orb 0.7",
-        "How to use it: one small chore before the evening starts; drive gently home tonight, the rain lands right around then"
+        "How to use it: be home, be warm, let the day be about the people in it"
       ]
     },
     {
       "h": "Job leads",
       "items": [
-        "46th straight quiet sweep: 0 new construction-dispatch postings",
+        "47th straight quiet sweep: 0 new construction-dispatch postings",
         "Tracker holds at 49, nothing merged"
       ]
     },
     {
       "h": "News",
       "items": [
-        "UniUni delivery carrier shut down US ops, about a million holiday packages stranded; check anything you're waiting on",
-        "King tides through the holidays, coastal flooding possible at high tide around the Bay",
-        "Sheng Thao faces possible decades after conviction, sentencing not set",
-        "Caltrans shut the Caldecott tunnel for a stretch last night",
-        "Antioch Animal Services: PeppermINT the friendly 2-year-old and Lunchbox the 112-pound sweetheart await homes"
+        "Over 30 earthquakes rippled the East Bay overnight after a magnitude 3.7; no damage reported so far",
+        "Contra Costa DA charged both men in CHP Officer Wheeler's death with gross vehicular manslaughter, both held on $1M bail",
+        "UniUni collapse still holding up packages, about a million stranded; check anything you're expecting",
+        "Flood watch for Bay shoreline spots runs through Saturday afternoon (king tides plus storm)"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "Easy win: ten minutes on the four credit-file alerts.",
+      "lead": "Easy win: the iron, reminder at 9. It's Christmas; the packet, appeal, and credit alerts keep till the weekend without penalty.",
       "items": [
-        "STD appeal packet: still waiting on your signature",
-        "DE 2501 SDI packet in motion",
-        "Quiet holiday: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight"
+        "Machinery still runs: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight"
       ]
     },
     {
       "h": "Family",
       "items": [
-        "Tony's VA clinic appointment this morning in Martinez, 9-10am",
-        "Pay Day: Nov Commissions lands today",
-        "Rain starts around evening; take it easy driving home from Christmas Eve dinner"
+        "Tony's, Family, and your calendar all quiet today",
+        "Dry afternoon and evening; rain eases back in overnight"
       ]
     }
   ]
