@@ -1,10 +1,10 @@
 {
-  "updatedLocal": "Wed Dec 23, 2026, 5:02 PM PT",
+  "updatedLocal": "Thu Dec 24, 2026, 5:09 PM PT",
   "last24h": {
-    "visits": 0,
-    "uniqueVisitors": 0,
-    "pageViews": 0,
-    "topSource": "None (quiet Wednesday, Christmas Eve eve)"
+    "visits": 1,
+    "uniqueVisitors": 1,
+    "pageViews": 1,
+    "topSource": "not broken out (single-visit day)"
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
@@ -12,9 +12,9 @@
     "pageViews": 80,
     "resumeOpens": {
       "total": 0,
-      "detail": "/Clarissa-Ward-Resume.html: 0 page views via Path-equals filter (last 30 days, Nov 23-Dec 23)"
+      "detail": "/Clarissa-Ward-Resume.html: 0 page views in the last 30 days, Nov 24-Dec 24, confirmed via Path-equals filter"
     },
     "printClicks": 10,
-    "note": "Last 30 days (Nov 23-Dec 23): 40 visits / 80 page views, flat vs yesterday's 40/80. Referers: direct (None) 30, www.clarissadward.com 20, planner.clarissadward.com 20, google 10. Paths: / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10. Hosts: www 40, planner 30, bare 10. Countries: US 60, China 10, UK 10. Page load p75 3,759 ms, LCP 252 ms, INP 13,176 ms, CLS 0. 10% sampling note applies. Resume page 0 opens in the window; /resume-print-click holds at 10 PV, ninth straight day. Note: resumeOpens counts /Clarissa-Ward-Resume.html only; the actual resume content pages (resume-logistics, resume-dispatch, /) carried the traffic."
+    "note": "Window Nov 24-Dec 24. 24h had its first nonzero day in over a week (1 visit / 1 page view, Christmas Eve). Referers: direct (None) 30, www.clarissadward.com 20, planner.clarissadward.com 20, google 10. Paths: / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10 (10th straight day at 10 pv). Hosts: www 40, planner 30, bare 10. Country: US 60, China 10, UK 10. Browsers: Unknown 30, Chrome 20, Edge 20, MobileSafari 10. Devices: Desktop 40, Tablet 30, Mobile 10. Web vitals (30d): p75 load 3,759 ms, FCP 3,680 ms, LCP 252 ms, INP 13,176 ms, CLS 0. resumeOpens counts /Clarissa-Ward-Resume.html only; the actual resume content pages (resume-logistics, resume-dispatch, /) carried the traffic. 10% sampling applies."
   }
 }
