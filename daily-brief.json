@@ -1,58 +1,59 @@
 {
-  "updatedLocal": "Fri Dec 25, 2026, 5:30 AM PT",
-  "headline": "Friday, Dec 25. Christmas Day, and it's the best weather window of the week.",
+  "updatedLocal": "Sat Dec 26, 2026, 5:30 AM PT",
+  "headline": "Saturday, Dec 26. The soaker's back today, then it clears out by dinnertime.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Overnight rain fades: 18% at 5am, gone by 9am. Mild, dry, mostly gray Christmas: 57 by 2pm, near-zero wind, dry through the evening. Light rain returns overnight (65%).",
+      "lead": "Rain arrives mid-morning, real by noon (100% at 1pm), shuts off fast: 15% by 5pm and dry after. Windy morning, gusts 28, 48-59F.",
       "items": [
-        "Fri 25: 56/45, mild dry day, light rain overnight",
-        "Sat 26: 54/44, the soaker again 0.8 in, gusts 25, clears by night",
-        "Sun 27: 50/44, dry, gray, quiet",
-        "Mon 28: 51/46, heavy rain about an inch",
-        "Tue 29: 54/46, heavy overnight 1.4 in, gusts 35",
-        "Wed 30: 56/48, rain day and night, windy"
+        "Sat 26: 54/44, rain noon-3pm, clears by 5pm",
+        "Sun 27: 52/44, dry, gray, quiet",
+        "Mon 28: 49/45, rain all day, near an inch",
+        "Tue 29: 50/46, rain day, heavy 1.7 in overnight, gusts 35",
+        "Wed 30: 57/45, rain day and night, gusts 31",
+        "Thu 31: 54/45, wet New Year's Eve, day and night"
       ]
     },
     {
       "h": "Your sky",
-      "lead": "The Moon sits on your natal Mercury this morning: feelings and words in the same room, the best day of the week to say the warm thing out loud, the card, the call, the toast. The sky votes for the living room over work brain, and yesterday's friction softens by afternoon.",
+      "lead": "The Moon sits on your Sun today, your day in the astro sense: the mood wants to be seen and treated well. The Moon also leans into Uranus, so an unplanned detour or game is today's good kind of gift. Yesterday's edge keeps softening.",
       "items": [
-        "Moon Cancer 23 waning gibbous, conjunct natal Mercury orb 2.4",
-        "Moon opposite natal MC orb 2.0, square natal Moon orb 2.5",
-        "Venus Scorpio 17 square natal Mars orb 0.9, easing",
-        "Saturn Aries 10 trine natal Sun orb 2.2",
-        "How to use it: be home, be warm, let the day be about the people in it"
+        "Moon Leo 6 waning gibbous, conjunct natal Sun orb 1.7, natal Venus orb 4.3",
+        "Moon sextile transiting Uranus orb 1.8",
+        "Venus Scorpio 18 square natal Mars orb 1.8, easing",
+        "Saturn Aries 10 trine natal Sun orb 2.3",
+        "How to use it: let the day bend around what you feel like doing; the loose plan is the right plan"
       ]
     },
     {
       "h": "Job leads",
       "items": [
-        "47th straight quiet sweep: 0 new construction-dispatch postings",
+        "48th straight quiet sweep: 0 new construction-dispatch postings",
         "Tracker holds at 49, nothing merged"
       ]
     },
     {
       "h": "News",
       "items": [
-        "Over 30 earthquakes rippled the East Bay overnight after a magnitude 3.7; no damage reported so far",
-        "Contra Costa DA charged both men in CHP Officer Wheeler's death with gross vehicular manslaughter, both held on $1M bail",
-        "UniUni collapse still holding up packages, about a million stranded; check anything you're expecting",
-        "Flood watch for Bay shoreline spots runs through Saturday afternoon (king tides plus storm)"
+        "East Bay quake swarm kept going overnight after Thursday's magnitude 3.7; still no damage reports",
+        "Flood watch for Bay shoreline spots runs through 3pm today, king tides plus storm",
+        "Sheng Thao verdict reaction still rippling",
+        "$25 million SuperLotto Plus from the Dec 23 drawing sold at an East Bay ARCO; check old tickets"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "Easy win: the iron, reminder at 9. It's Christmas; the packet, appeal, and credit alerts keep till the weekend without penalty.",
+      "lead": "Easy win: check tracking on anything you're waiting for, the UniUni mess is holding up about a million packages. No iron today (tomorrow).",
       "items": [
-        "Machinery still runs: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight"
+        "Machinery still runs: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight",
+        "DE 2501 packet, STD appeal signature, credit alerts all waiting on you, no rush today"
       ]
     },
     {
       "h": "Family",
       "items": [
-        "Tony's, Family, and your calendar all quiet today",
-        "Dry afternoon and evening; rain eases back in overnight"
+        "Tony's, Family, and your calendar all quiet today and tomorrow",
+        "Indoor morning, dry evening after the storm"
       ]
     }
   ]
