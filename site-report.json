@@ -1,10 +1,10 @@
 {
-  "updatedLocal": "Thu Dec 24, 2026, 5:09 PM PT",
+  "updatedLocal": "Fri Dec 25, 2026, 5:14 PM PT",
   "last24h": {
-    "visits": 1,
-    "uniqueVisitors": 1,
-    "pageViews": 1,
-    "topSource": "not broken out (single-visit day)"
+    "visits": 0,
+    "uniqueVisitors": 0,
+    "pageViews": 0,
+    "topSource": "None (quiet Christmas Day)"
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
@@ -12,9 +12,9 @@
     "pageViews": 80,
     "resumeOpens": {
       "total": 0,
-      "detail": "/Clarissa-Ward-Resume.html: 0 page views in the last 30 days, Nov 24-Dec 24, confirmed via Path-equals filter"
+      "detail": "/Clarissa-Ward-Resume.html: 0 page views in the last 30 days, Nov 25-Dec 25, confirmed via Path-equals filter"
     },
     "printClicks": 10,
-    "note": "Window Nov 24-Dec 24. 24h had its first nonzero day in over a week (1 visit / 1 page view, Christmas Eve). Referers: direct (None) 30, www.clarissadward.com 20, planner.clarissadward.com 20, google 10. Paths: / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10 (10th straight day at 10 pv). Hosts: www 40, planner 30, bare 10. Country: US 60, China 10, UK 10. Browsers: Unknown 30, Chrome 20, Edge 20, MobileSafari 10. Devices: Desktop 40, Tablet 30, Mobile 10. Web vitals (30d): p75 load 3,759 ms, FCP 3,680 ms, LCP 252 ms, INP 13,176 ms, CLS 0. resumeOpens counts /Clarissa-Ward-Resume.html only; the actual resume content pages (resume-logistics, resume-dispatch, /) carried the traffic. 10% sampling applies."
+    "note": "Window Nov 25-Dec 25. 24h (Dec 24 17:14-Dec 25 17:14 PT) quiet on Christmas Day: 0 visits, 0 page views, so the Dec 24 single visit did not repeat. 30d totals flat at 40 visits / 80 page views as the window slid. Referers: direct (None) 30, www.clarissadward.com 20, planner.clarissadward.com 20, google 10. Paths: / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10 (11th straight day at 10 pv). Hosts: www 40, planner 30, bare 10. Country: US 60, China 10, UK 10. Browsers: Unknown 30, Chrome 20, Edge 20, MobileSafari 10. OS: Unknown 30, Windows 30, MacOSX 10, iOS 10. Devices: Desktop 40, Tablet 30, Mobile 10. Engines: Blink 40, WebKit 40. Web vitals (30d): p75 load 3,759 ms, FCP 3,680 ms, LCP 252 ms, INP 13,176 ms, CLS 0. resumeOpens counts /Clarissa-Ward-Resume.html only; the actual resume content pages (resume-logistics, resume-dispatch, /) carried the traffic. 10% sampling applies."
   }
 }
