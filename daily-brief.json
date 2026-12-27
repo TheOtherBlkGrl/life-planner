@@ -1,59 +1,59 @@
 {
-  "updatedLocal": "Sat Dec 26, 2026, 5:30 AM PT",
-  "headline": "Saturday, Dec 26. The soaker's back today, then it clears out by dinnertime.",
+  "updatedLocal": "Sun Dec 27, 2026, 5:30 AM PT",
+  "headline": "Sunday, Dec 27. The dry day, use it: it's the last calm one this week.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Rain arrives mid-morning, real by noon (100% at 1pm), shuts off fast: 15% by 5pm and dry after. Windy morning, gusts 28, 48-59F.",
+      "lead": "All-day dry, gray and mild: 48 at dawn to 53 by mid-afternoon, barely any wind. The weather service calls today the last day to prep the house for an impactful week of rain and wind. Cold advisory (33-38F) out at 9am.",
       "items": [
-        "Sat 26: 54/44, rain noon-3pm, clears by 5pm",
-        "Sun 27: 52/44, dry, gray, quiet",
-        "Mon 28: 49/45, rain all day, near an inch",
-        "Tue 29: 50/46, rain day, heavy 1.7 in overnight, gusts 35",
-        "Wed 30: 57/45, rain day and night, gusts 31",
-        "Thu 31: 54/45, wet New Year's Eve, day and night"
+        "Sun 27: 52/45, dry all day, calm, prep day",
+        "Mon 28: 52/46, rain most of the day",
+        "Tue 29: 54/47, heavy rain day, heavy 1.8 in overnight, gusts 31",
+        "Wed 30: 55/50, rain day and night, gusts 31",
+        "Thu 31: 54/46, wet New Year's Eve",
+        "Fri 1: 50/43, wet New Year's Day, clears at night"
       ]
     },
     {
       "h": "Your sky",
-      "lead": "The Moon sits on your Sun today, your day in the astro sense: the mood wants to be seen and treated well. The Moon also leans into Uranus, so an unplanned detour or game is today's good kind of gift. Yesterday's edge keeps softening.",
+      "lead": "The Moon walks through Leo beside Jupiter and lines up almost perfectly with your own Moon: inner mood and outer mood agree today, a rare easy feeling, with energy up next to your natal Mars. One snag, Moon square Venus, a want-versus-should tug, likely about a treat.",
       "items": [
-        "Moon Leo 6 waning gibbous, conjunct natal Sun orb 1.7, natal Venus orb 4.3",
-        "Moon sextile transiting Uranus orb 1.8",
-        "Venus Scorpio 18 square natal Mars orb 1.8, easing",
+        "Moon Leo 20 waning gibbous, sextile natal Moon orb 0.2, conjunct natal Mars orb 4.3",
+        "Moon conjunct transiting Jupiter orb 3.4, square transiting Venus orb 1.5",
+        "Venus Scorpio 19 trine natal Mercury orb 1.5",
         "Saturn Aries 10 trine natal Sun orb 2.3",
-        "How to use it: let the day bend around what you feel like doing; the loose plan is the right plan"
+        "How to use it: the sky agrees with you today, spend the lift on something that pays you back while the rain takes the week off"
       ]
     },
     {
       "h": "Job leads",
       "items": [
-        "48th straight quiet sweep: 0 new construction-dispatch postings",
+        "49th straight quiet sweep: 0 new construction-dispatch postings",
         "Tracker holds at 49, nothing merged"
       ]
     },
     {
       "h": "News",
       "items": [
-        "East Bay quake swarm kept going overnight after Thursday's magnitude 3.7; still no damage reports",
-        "Flood watch for Bay shoreline spots runs through 3pm today, king tides plus storm",
-        "Sheng Thao verdict reaction still rippling",
-        "$25 million SuperLotto Plus from the Dec 23 drawing sold at an East Bay ARCO; check old tickets"
+        "Weather service: Sunday is the last day to prepare your home ahead of an impactful week of rain and wind",
+        "East Bay quake swarm still going as of Saturday night, no damage reported",
+        "Saturday's king-tide flood watch expired, nothing new active today",
+        "$25 million SuperLotto ticket from Dec 23 sold at an East Bay ARCO still the lottery story of the week"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "Easy win: check tracking on anything you're waiting for, the UniUni mess is holding up about a million packages. No iron today (tomorrow).",
+      "lead": "Easy win: the iron, reminder at 9. Then one outdoor prep item while it's dry, drains, gutters, anything that catches water.",
       "items": [
-        "Machinery still runs: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight",
-        "DE 2501 packet, STD appeal signature, credit alerts all waiting on you, no rush today"
+        "DE 2501 packet, STD appeal signature, credit alerts keep until you want them",
+        "Machinery runs as usual: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight"
       ]
     },
     {
       "h": "Family",
       "items": [
         "Tony's, Family, and your calendar all quiet today and tomorrow",
-        "Indoor morning, dry evening after the storm"
+        "The whole week after today is rain, so if anything outdoor is calling, today's the day"
       ]
     }
   ]
