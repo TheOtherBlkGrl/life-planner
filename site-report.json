@@ -1,5 +1,5 @@
 {
-  "updatedLocal": "Sun Dec 27, 2026, 5:11 PM PT",
+  "updatedLocal": "Mon Dec 28, 2026, 5:11 PM PT",
   "last24h": {
     "visits": 0,
     "uniqueVisitors": 0,
@@ -12,9 +12,9 @@
     "pageViews": 80,
     "resumeOpens": {
       "total": 0,
-      "detail": "/Clarissa-Ward-Resume.html read No data (0 page views) in the current 30d window (Nov 27-Dec 27) via Path-equals filter at ~5:10pm PT. Yesterday's same filter read 10 pv over Nov 26-Dec 26; with the window rolled one day forward the 10 vanished, so all 10 opens were on Nov 26, the day that just rolled out. Day is now pinned."
+      "detail": "/Clarissa-Ward-Resume.html read No data (0 page views) in the current 30d window (Nov 28-Dec 28) via Path-equals filter at ~5:10pm PT. The only 10 opens ever seen were on Nov 26, which has now slid out of every window. Stay at 0."
     },
     "printClicks": 10,
-    "note": "Window Nov 27-Dec 27. 24h (Dec 26 17:07-Dec 27 17:07 PT) had 0 visits / 0 page views; quiet Sunday. 30d totals flat at 40 visits / 80 page views as the window slid. Referers: direct (None) 30, www.clarissadward.com 20, planner.clarissadward.com 20, google 10. Paths: / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10 (13th straight day at 10 pv). Hosts: www 40, planner 30, bare 10. Country: US 60, China 10, UK 10. Browsers: Unknown 30, Chrome 20, Edge 20, MobileSafari 10. OS: Unknown 30, Windows 30, MacOSX 10, iOS 10. Devices: Desktop 40, Tablet 30, Mobile 10. Engines: Blink 40, WebKit 40. Chart spikes: Dec 1-2 (~10 pv each), Dec 6 (30), Dec 10 (30). Web vitals (30d): p75 load 3,759 ms, FCP 3,680 ms, LCP 252 ms, INP 13,176 ms, CLS 0. resumeOpens counts /Clarissa-Ward-Resume.html only; the actual resume content pages (resume-logistics, resume-dispatch, /) carried the bulk of the traffic. 10% sampling applies."
+    "note": "Window Nov 28-Dec 28. 24h (Dec 27 17:03-Dec 28 17:03 PT) had 0 visits / 0 page views; quiet Monday. 30d totals flat at 40 visits / 80 page views as the window slid. Referers: direct (None) 30, www.clarissadward.com 20, planner.clarissadward.com 20, google 10. Paths: / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10 (13th straight day at 10 pv). Hosts: www 40, planner 30, bare 10. Country: US 60, China 10, UK 10. Browsers: Unknown 30, Chrome 20, Edge 20, MobileSafari 10. OS: Unknown 30, Windows 30, MacOSX 10, iOS 10. Devices: Desktop 40, Tablet 30, Mobile 10. Engines: Blink 40, WebKit 40. Chart spikes: Dec 1-2 (~10 pv each), Dec 6 (30), Dec 10 (30). Web vitals (30d): p75 load 3,759 ms, FCP 3,680 ms, LCP 252 ms, INP 13,176 ms, CLS 0. resumeOpens counts /Clarissa-Ward-Resume.html only; the actual resume content pages (resume-logistics, resume-dispatch, /) carried the bulk of the traffic. 10% sampling applies."
   }
 }
