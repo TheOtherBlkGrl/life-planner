@@ -1,59 +1,60 @@
 {
-  "updatedLocal": "Mon Dec 28, 2026, 5:30 AM PT",
-  "headline": "Monday, Dec 28. Rain comes back after a dry morning, then it's on and off all week.",
+  "updatedLocal": "Tue Dec 29, 2026, 5:30 AM PT",
+  "headline": "Tuesday, Dec 29. This is the storm day: rain most of the day, then the big act overnight.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Dry through about noon, rain arrives early afternoon and peaks 2-3pm (90%+), easing after 6pm. 47-56F, gusts to 22 around midday.",
+      "lead": "Steady rain by afternoon, full-on from 7pm. Overnight is the real event: about 1.3 in with gusts to 41 mph. 46-55F today.",
       "items": [
-        "Mon 28: 53/46, dry morning, rain early afternoon, eases by night",
-        "Tue 29: 55/47, heavy rain day, heavy 1.7 in overnight, gusts 34",
-        "Wed 30: 57/48, light rain day and night, gusts 27",
-        "Thu 31: 54/48, drizzly New Year's Eve",
-        "Fri 1: 52/46, light rain, mild New Year's Day",
-        "Sat 2: 55/46, first real dry day, partly sunny"
+        "Tue 29: 55/48, steady afternoon rain, heavy overnight, gusts to 41",
+        "Wed 30: 52/47, rain day, gusts to 30",
+        "Thu 31: 50/46, mostly dry daytime, rain returns for NYE evening",
+        "Fri 1: 46/45, light rain, cooler",
+        "Sat 2: 52/45, dry, partly sunny",
+        "Sun 3: 46/43, showers return"
       ]
     },
     {
       "h": "Your sky",
-      "lead": "Moon on Mars: restless go-do-something energy, and a trine to Mercury makes the paperwork brain good today, one of the better mornings this month for a form. The counterweight, a tight square to Uranus, means the day changes shape; keep plans loose.",
+      "lead": "Virgo moon: checklist energy, tidy work, finish the small thing you've been avoiding. Soft day, no hard angles; the clear flow is still Venus to Mercury, words and paperwork land well. Today is for tidy work, not bold moves.",
       "items": [
-        "Moon Virgo 4 waning gibbous, conjunct Mars orb 1.1, trine Mercury orb 0.8",
-        "Moon square Uranus orb 0.6",
-        "Venus Scorpio 20 trine natal Mercury orb 0.5, square natal Mars orb 3.7 easing",
+        "Moon Virgo 18 waning gibbous, sextile natal Mercury orb 2.6, sextile transiting Venus orb 3.0",
+        "Venus Scorpio 21 trine natal Mercury orb 0.4, square natal Mars orb 4.6 fading",
         "Saturn Aries 11 trine natal Sun orb 2.3",
-        "How to use it: 30 minutes on the DE 2501 or the appeal signature would clear a pending item on a day the sky is helping"
+        "How to use it: inside day while the storm runs; 30 minutes on the DE 2501 or the appeal signature would clear one of the two"
       ]
     },
     {
       "h": "Job leads",
       "items": [
-        "50th straight quiet sweep: 0 new construction-dispatch postings",
+        "51st straight quiet sweep: 0 new construction-dispatch postings",
         "Tracker holds at 49, nothing merged"
       ]
     },
     {
       "h": "News",
       "items": [
-        "Flood watch covers the Bay Area most of the week; major coastal flooding Wed-Fri at bayshore spots, king tides plus storms",
-        "Advisory covers East Bay interior valleys Tue 1pm-Wed 4pm",
-        "East Bay quake swarm still going Sunday night, no damage",
-        "CHP investigating a pedestrian hit early Sunday at the westbound SR-24 connector to I-580"
+        "Flood watch runs 1pm today through early Saturday; East Bay expected to see 4-6 inches",
+        "Antioch under 4 active alerts: high wind watch, flood watch, coastal flood watch, plus one more",
+        "Two power outages hit thousands of East Bay customers Monday; charge phones, find the flashlight",
+        "East Bay quake swarm still going Monday night",
+        "East Bay SPCA waiving adoption fees through Jan 3"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "Easy win: the iron, reminder at 9. Calendar housekeeping: the 9am Fubo reminder is moot, cancelled last night with no charge, say the word and I'll clear it.",
+      "lead": "No iron today. Easy win: charge devices and get the flashlight out before evening; the overnight wind is the risk window.",
       "items": [
-        "Machinery runs: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight",
+        "9am dog-food price check runs on its own",
+        "Machinery: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight",
         "DE 2501, STD appeal signature, credit alerts still wait on you"
       ]
     },
     {
       "h": "Family",
       "items": [
-        "Tony's, Family, and your calendar otherwise quiet today and tomorrow",
-        "Dry until early afternoon, morning is the out-of-the-house window"
+        "Tony's and Family calendars quiet today and tomorrow",
+        "Stay put this evening; the dry window was this morning"
       ]
     }
   ]
