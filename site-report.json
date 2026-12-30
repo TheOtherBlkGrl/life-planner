@@ -1,10 +1,10 @@
 {
-  "updatedLocal": "Mon Dec 28, 2026, 5:11 PM PT",
+  "updatedLocal": "Tue Dec 29, 2026, 5:09 PM PT",
   "last24h": {
-    "visits": 0,
-    "uniqueVisitors": 0,
-    "pageViews": 0,
-    "topSource": "None (no traffic in window)"
+    "visits": 1,
+    "uniqueVisitors": 1,
+    "pageViews": 1,
+    "topSource": "Direct (single visit in window)"
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
@@ -12,9 +12,31 @@
     "pageViews": 80,
     "resumeOpens": {
       "total": 0,
-      "detail": "/Clarissa-Ward-Resume.html read No data (0 page views) in the current 30d window (Nov 28-Dec 28) via Path-equals filter at ~5:10pm PT. The only 10 opens ever seen were on Nov 26, which has now slid out of every window. Stay at 0."
+      "detail": "/Clarissa-Ward-Resume.html read No data (0 page views) in the current 30d window (Nov 29-Dec 29); the only 10 opens were Nov 26, now out of view"
     },
-    "printClicks": 10,
-    "note": "Window Nov 28-Dec 28. 24h (Dec 27 17:03-Dec 28 17:03 PT) had 0 visits / 0 page views; quiet Monday. 30d totals flat at 40 visits / 80 page views as the window slid. Referers: direct (None) 30, www.clarissadward.com 20, planner.clarissadward.com 20, google 10. Paths: / 50, /resume-logistics.html 10, /resume-dispatch.html 10, /resume-print-click 10 (14th straight day at 10 pv). Hosts: www 40, planner 30, bare 10. Country: US 60, China 10, UK 10. Browsers: Unknown 30, Chrome 20, Edge 20, MobileSafari 10. OS: Unknown 30, Windows 30, MacOSX 10, iOS 10. Devices: Desktop 40, Tablet 30, Mobile 10. Engines: Blink 40, WebKit 40. Chart spikes: Dec 1-2 (~10 pv each), Dec 6 (30), Dec 10 (30). Web vitals (30d): p75 load 3,759 ms, FCP 3,680 ms, LCP 252 ms, INP 13,176 ms, CLS 0. resumeOpens counts /Clarissa-Ward-Resume.html only; the actual resume content pages (resume-logistics, resume-dispatch, /) carried the bulk of the traffic. 10% sampling applies."
-  }
+    "printClicks": {
+      "total": 10,
+      "detail": "resume-print-click holds at 10 pv, fifteenth straight day at the same count"
+    },
+    "windowLabel": "Last 30 days (Nov 29-Dec 29, 2026)",
+    "topReferer": "None (direct): 30 pv; then www.clarissadward.com 20, planner.clarissadward.com 20, www.google.com 10",
+    "topPaths": "/ 50 pv; resume-logistics 10; resume-dispatch 10; resume-print-click 10",
+    "topHosts": "www 40; planner 30; bare clarissadward.com 10",
+    "countries": "US 60 pv; China 10; UK 10",
+    "chartSpikes": "flat ~10 pv Nov 29-Dec 1, 30 pv Dec 5, 30 pv Dec 10-11, flat low elsewhere"
+  },
+  "vitals": {
+    "p75Load": "3,759 ms",
+    "firstPaint": "3,680 ms",
+    "firstContentfulPaint": "3,680 ms",
+    "largestContentfulPaint": "252 ms",
+    "inp": "13,176 ms",
+    "cls": "0"
+  },
+  "notes": [
+    "First nonzero 24h window since Dec 26: 1 visit / 1 page view today (Dec 28 17:04-Dec 29 17:04).",
+    "30d totals flat at 40 visits / 80 page views, unchanged for days.",
+    "Resume page filter still reads 0 in the 30d window; Nov 26 opens fully slid out.",
+    "Core Web Vitals p75 INP remains very high (13.2 s) and load slow (3.8 s); LCP and CLS fine."
+  ]
 }
