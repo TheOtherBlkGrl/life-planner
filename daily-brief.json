@@ -1,60 +1,58 @@
 {
-  "updatedLocal": "Tue Dec 29, 2026, 5:30 AM PT",
-  "headline": "Tuesday, Dec 29. This is the storm day: rain most of the day, then the big act overnight.",
+  "updatedLocal": "Wed Dec 30, 2026, 5:30 AM PT",
+  "headline": "Wednesday, Dec 30. Still wet, but the worst is behind: rain through midday, drying out by dinner.",
   "sections": [
     {
       "h": "Weather",
-      "lead": "Steady rain by afternoon, full-on from 7pm. Overnight is the real event: about 1.3 in with gusts to 41 mph. 46-55F today.",
+      "lead": "Morning rain with a blustery 8-10am stretch, heaviest 10am-noon, tapering after 4pm. 51-58F. Last night dropped about 1.2 in.",
       "items": [
-        "Tue 29: 55/48, steady afternoon rain, heavy overnight, gusts to 41",
-        "Wed 30: 52/47, rain day, gusts to 30",
-        "Thu 31: 50/46, mostly dry daytime, rain returns for NYE evening",
-        "Fri 1: 46/45, light rain, cooler",
-        "Sat 2: 52/45, dry, partly sunny",
-        "Sun 3: 46/43, showers return"
+        "Wed 30: 56/48, rain through noon, dry by dinner",
+        "Thu 31: 54/45, mostly dry day, light cloud NYE night",
+        "Fri 1: 43/44, rain and noticeably colder",
+        "Sat 2: 52/44, sunny, the week's best day",
+        "Sun 3: 50/44, rain back, gusts 28",
+        "Mon 4: 52/44, gray but mostly dry"
       ]
     },
     {
       "h": "Your sky",
-      "lead": "Virgo moon: checklist energy, tidy work, finish the small thing you've been avoiding. Soft day, no hard angles; the clear flow is still Venus to Mercury, words and paperwork land well. Today is for tidy work, not bold moves.",
+      "lead": "Last-quarter Moon in Libra: a weighing, decide-the-balance day. The tight Neptune opposition adds fog, so details look righter than they are; double-check anything before you send or sign it. The Moon's soft nod to your Venus says build in one small comfort.",
       "items": [
-        "Moon Virgo 18 waning gibbous, sextile natal Mercury orb 2.6, sextile transiting Venus orb 3.0",
-        "Venus Scorpio 21 trine natal Mercury orb 0.4, square natal Mars orb 4.6 fading",
-        "Saturn Aries 11 trine natal Sun orb 2.3",
-        "How to use it: inside day while the storm runs; 30 minutes on the DE 2501 or the appeal signature would clear one of the two"
+        "Moon Libra 1 last quarter, opposition transiting Neptune orb 0.5, sextile natal Venus orb 1.2",
+        "Venus Scorpio 22 trine natal Mercury orb 1.4",
+        "Saturn Aries 11 trine natal Sun orb 2.4",
+        "How to use it: draft and read twice today, send tomorrow when the fog lifts; a tidy review day, not a signature day"
       ]
     },
     {
       "h": "Job leads",
       "items": [
-        "51st straight quiet sweep: 0 new construction-dispatch postings",
+        "52nd straight quiet sweep: 0 new construction-dispatch postings",
         "Tracker holds at 49, nothing merged"
       ]
     },
     {
       "h": "News",
       "items": [
-        "Flood watch runs 1pm today through early Saturday; East Bay expected to see 4-6 inches",
-        "Antioch under 4 active alerts: high wind watch, flood watch, coastal flood watch, plus one more",
-        "Two power outages hit thousands of East Bay customers Monday; charge phones, find the flashlight",
-        "East Bay quake swarm still going Monday night",
-        "East Bay SPCA waiving adoption fees through Jan 3"
+        "Bridge tolls jump to as much as $10 starting Friday across the seven East Bay bridges, Antioch Bridge included; FasTrak gets the standard rate",
+        "Fresh flood watch for Antioch re-issued Tuesday afternoon, still active through the week",
+        "Storm pushed evacuation orders in Marin and Santa Cruz counties; nothing for Contra Costa",
+        "Antioch Animal Services still has Lunchbox the 112-pound dog, and neighbors are giving away plant stands"
       ]
     },
     {
       "h": "Ease into the day",
-      "lead": "No iron today. Easy win: charge devices and get the flashlight out before evening; the overnight wind is the risk window.",
+      "lead": "Iron today, reminder at 9. Calendar flags Expense Report due Friday, worth a look before the holiday swallows it.",
       "items": [
-        "9am dog-food price check runs on its own",
         "Machinery: apply 10am and 7pm, sweep 3pm, analytics 5pm, purge 6pm, journal at midnight",
-        "DE 2501, STD appeal signature, credit alerts still wait on you"
+        "DE 2501, STD appeal signature, credit alerts still wait on you; tomorrow reads as the better send-day"
       ]
     },
     {
       "h": "Family",
       "items": [
         "Tony's and Family calendars quiet today and tomorrow",
-        "Stay put this evening; the dry window was this morning"
+        "Thursday night looks dry, better NYE news than yesterday's forecast"
       ]
     }
   ]
