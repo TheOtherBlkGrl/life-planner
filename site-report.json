@@ -1,29 +1,29 @@
 {
-  "updatedLocal": "Tue Dec 29, 2026, 5:09 PM PT",
+  "updatedLocal": "Wed Dec 30, 2026, 5:06 PM PT",
   "last24h": {
-    "visits": 1,
-    "uniqueVisitors": 1,
-    "pageViews": 1,
-    "topSource": "Direct (single visit in window)"
+    "visits": 0,
+    "uniqueVisitors": 0,
+    "pageViews": 0,
+    "topSource": "None (quiet window, Dec 29 17:02-Dec 30 17:02)"
   },
   "sinceLaunch": {
     "startDate": "Oct 18",
-    "visits": 40,
-    "pageViews": 80,
+    "visits": 30,
+    "pageViews": 70,
     "resumeOpens": {
       "total": 0,
-      "detail": "/Clarissa-Ward-Resume.html read No data (0 page views) in the current 30d window (Nov 29-Dec 29); the only 10 opens were Nov 26, now out of view"
+      "detail": "/Clarissa-Ward-Resume.html read No data (0 page views) in the current 30d window (Dec 1-Dec 30); the only 10 opens were Nov 26, well out of view"
     },
     "printClicks": {
       "total": 10,
-      "detail": "resume-print-click holds at 10 pv, fifteenth straight day at the same count"
+      "detail": "resume-print-click holds at 10 pv, sixteenth straight day at the same count"
     },
-    "windowLabel": "Last 30 days (Nov 29-Dec 29, 2026)",
-    "topReferer": "None (direct): 30 pv; then www.clarissadward.com 20, planner.clarissadward.com 20, www.google.com 10",
-    "topPaths": "/ 50 pv; resume-logistics 10; resume-dispatch 10; resume-print-click 10",
-    "topHosts": "www 40; planner 30; bare clarissadward.com 10",
-    "countries": "US 60 pv; China 10; UK 10",
-    "chartSpikes": "flat ~10 pv Nov 29-Dec 1, 30 pv Dec 5, 30 pv Dec 10-11, flat low elsewhere"
+    "windowLabel": "Last 30 days (Dec 1-Dec 30, 2026)",
+    "topReferer": "three-way tie at 20 pv: planner.clarissadward.com, www.clarissadward.com, None (direct); then www.google.com 10",
+    "topPaths": "/ 50 pv; resume-dispatch 10; resume-print-click 10 (resume-logistics slid out of the window)",
+    "topHosts": "www 40; planner 30",
+    "countries": "US 60 pv; China 10 (UK slid out)",
+    "chartSpikes": "10 pv Dec 1, 30 pv Dec 5, 30 pv ~Dec 10, flat low elsewhere"
   },
   "vitals": {
     "p75Load": "3,759 ms",
@@ -34,9 +34,9 @@
     "cls": "0"
   },
   "notes": [
-    "First nonzero 24h window since Dec 26: 1 visit / 1 page view today (Dec 28 17:04-Dec 29 17:04).",
-    "30d totals flat at 40 visits / 80 page views, unchanged for days.",
-    "Resume page filter still reads 0 in the 30d window; Nov 26 opens fully slid out.",
+    "24h window quiet again: 0 visits / 0 page views (Dec 29 17:02-Dec 30 17:02).",
+    "30d totals dropped 40/80 to 30/70 as the last late-November traffic slid out of the window.",
+    "Resume page filter still reads 0 in the 30d window; Nov 26 opens remain out of view.",
     "Core Web Vitals p75 INP remains very high (13.2 s) and load slow (3.8 s); LCP and CLS fine."
   ]
 }
