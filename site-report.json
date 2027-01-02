@@ -1,42 +1,36 @@
 {
-  "updatedLocal": "Thu Dec 31, 2026, 5:12 PM PT",
+  "updatedLocal": "Fri Jan 1, 2027, 5:17 PM PT",
   "last24h": {
     "visits": 0,
-    "uniqueVisitors": 0,
     "pageViews": 0,
-    "topSource": "None (quiet window, Dec 30 17:08-Dec 31 17:08)"
+    "window": "Dec 31 17:14-Jan 1 17:14 PT"
   },
+  "topSource": "None (quiet New Year window, Dec 31 17:14-Jan 1 17:14)",
   "sinceLaunch": {
-    "startDate": "Oct 18",
     "visits": 20,
     "pageViews": 60,
-    "resumeOpens": {
-      "total": 0,
-      "detail": "/Clarissa-Ward-Resume.html filter reads No data (0 page views) in the current 30d window (Dec 2-Dec 31); Nov 26's 10 opens remain out of view"
-    },
-    "printClicks": {
-      "total": 10,
-      "detail": "resume-print-click holds at 10 pv, seventeenth straight day at the same count"
-    },
-    "windowLabel": "Last 30 days (Dec 2-Dec 31, 2026)",
-    "topReferer": "three-way tie at 20 pv: planner.clarissadward.com, www.clarissadward.com, None (direct)",
-    "topPaths": "/ 40 pv; resume-dispatch 10; resume-print-click 10",
-    "topHosts": "www 30; planner 30",
-    "countries": "US 50 pv; China 10",
-    "chartSpikes": "30 pv Dec 5, 30 pv Dec 10, flat zero elsewhere; the Dec 1 spike slid out of the window"
+    "window": "Dec 2-Jan 1, 2027 (last 30 days)"
   },
+  "resumeOpens": {
+    "pv": 0,
+    "note": "No data on the Path equals /Clarissa-Ward-Resume.html filter (last 30 days)"
+  },
+  "printClicks": {
+    "pv": 10,
+    "note": "eighteenth straight day at 10 pv"
+  },
+  "referers": "Three-way tie at 20 pv: planner.clarissadward.com, www.clarissadward.com, None (direct); google no longer in the top rows",
+  "paths": "/ 40, /resume-dispatch.html 10, /resume-print-click 10",
+  "hosts": "planner.clarissadward.com 30, www.clarissadward.com 30",
+  "countries": "US 50, China 10",
+  "browsers": "Unknown 30, Edge 20, MobileSafari 10",
+  "chartSpikes": "30 pv Dec 5 and 30 pv Dec 10 are what's left; nothing new in the last 30 days",
   "vitals": {
-    "p75Load": "3,759 ms",
-    "firstPaint": "3,680 ms",
-    "firstContentfulPaint": "3,680 ms",
-    "largestContentfulPaint": "252 ms",
-    "inp": "13,176 ms",
-    "cls": "0"
-  },
-  "notes": [
-    "24h window quiet: 0 visits / 0 page views (Dec 30 17:08-Dec 31 17:08).",
-    "30d totals dropped 30/70 to 20/60 as the Dec 1 spike (10 visits/10 pv) slid out of the window; Dec 5 and Dec 10 spikes remain.",
-    "Resume page filter still reads 0 in the 30d window; Nov 26 opens remain out of view.",
-    "Core Web Vitals p75 INP remains very high (13.2 s) and load slow (3.8 s); LCP and CLS fine."
-  ]
+    "p75LoadMs": 3759,
+    "firstPaintMs": 3680,
+    "firstContentfulPaintMs": 3680,
+    "lcpMs": 252,
+    "inpMs": 13176,
+    "cls": 0
+  }
 }
